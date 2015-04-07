@@ -1,6 +1,8 @@
 
 # Challenges on table..
 
+## Development, Deployment and testing
+
   * DevOps in practice (JAMK)
   * Contriboard Development & Deployment (JAMK)
   * Contriboard porting on micro service platform (Digia)

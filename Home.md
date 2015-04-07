@@ -1,22 +1,9 @@
 # Challenge Factory 2015
 
-![](http://n4sjamk.github.io/img/challenge_factory_wheel.png)
+## Current Progress 
 
-## Introduction & Reqruite Day 
+  * Info day 8.4.2015 D505 9:30-10:30  [Agenda08042015](
 
-  * Wednesday 8.4.2015
-  * Location: ICT Dynamo, Piippukatu 2, Class D505 "Koivuluokka"
-  * Time:     9:30 - 10:30 
-
-#Agenda
-
-  * N4S
-  * N4S@JAMK
-  * Challenge Factory
-  * [Opiskelijat osana tutkimushanketta?](https://www.dropbox.com/s/xqiquyf0k7ayn45/N4SJAMK-intro.pdf?dl=0)
-  * [Same in English](https://www.dropbox.com/s/44fa27dcia34w7z/N4SJAMK-intro%20-in-english.pdf?dl=0)
-  * Focus areas for summer 2015
-  * 
   
 Questions? 
 

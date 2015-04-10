@@ -11,3 +11,11 @@
 | Mikko Pöyhönen | G7811@student.jamk.fi  | verkkotekniikka | - | :-1: |
 | Arttu Henell | G3073@student.jamk.fi | IIO11S1 | - | :-1: |
 | Antti Pietiläinen | H9552@student.jamk.fi | - | - | :-1: |
+
+Proposed time slots for Tuesday 14.4.2015 !
+
+9:15, 9:45, 10:15, 10:45, 11:15, 12:15, 12:45, 13:15, 13:45  
+
+Proposed time slots for Wednesday 15.4.2015 !
+
+9:15, 9:45, 10:15, 10:45, 11:15, 12:15, 12:45, 13:15, 13:45  

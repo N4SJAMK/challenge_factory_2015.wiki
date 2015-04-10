@@ -7,7 +7,6 @@ Interviews are done at D555
 
 | Name | Email | Unit | When | Done?  |
 | :------: | :-------: | :-------: | :-------: | :-------: |
-
 | Arttu Henell | G3073@student.jamk.fi | IIO11S1 | Tuesday 9:15 | :-1: |
 | Mikko Pöyhönen | G7811@student.jamk.fi  | verkkotekniikka | Tuesday 11:15 | :-1: |
 | Sami Singh | samuli@alajarvela.net | mediatekniikka, IDM12S1 | Tuesday 13:45 | :-1: |

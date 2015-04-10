@@ -2,9 +2,9 @@
 
 ## Current Progress 
 
-  * Info day 8.4.2015 D505 9:30-10:30  [Agenda08042015](
-  * [Status in Trello](https://trello.com/b/asG2coxf/challenge-factory-2015)
-  
+ 
+   [Interviews face to face](Schedule-interview-spring-2015) 
+ 
 Questions? 
 
   * No Money no honey? A: Yes there is no money offered, but a great team and lot of learning! 

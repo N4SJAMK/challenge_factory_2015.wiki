@@ -6,7 +6,7 @@
 | Janne Kuukkanen | h3387@student.jamk.fi | ohjelmistotekniikka | - | :-1: |
 | Aatu Pitkänen | g3315@student.jamk.fi | | - | :-1: |
 | Joni Huttunen | g3217@student.jamk.fi | | - | :-1: |
-| Sami Singh | samuli@alajarvela.net | | - | :-1: |
+| Sami Singh | samuli@alajarvela.net | mediatekniikka, IDM12S1 | Tuesday 13:45 | :-1: |
 | Matti, Jokitulppo | g8049@student.jamk.fi | - | - | :-1: |
 | Mikko Pöyhönen | G7811@student.jamk.fi  | verkkotekniikka | - | :-1: |
 | Arttu Henell | G3073@student.jamk.fi | IIO11S1 | - | :-1: |
@@ -14,7 +14,7 @@
 
 Proposed time slots for Tuesday 14.4.2015 !
 
-9:15, 9:45, 10:15, 10:45, 11:15, 12:15, 12:45, 13:15, 13:45  
+9:15, 9:45, 10:15, 10:45, 11:15, 12:15, 12:45, 13:15  
 
 Proposed time slots for Wednesday 15.4.2015 !
 

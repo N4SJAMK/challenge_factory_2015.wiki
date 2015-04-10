@@ -1,5 +1,5 @@
 
-| Nimi | Osoite | osasto | aikataulu | haastateltu?    |
+| Name | Email | Unit | When | Done?  |
 | :------: | :-------: | :-------: | :-------: | :-------: |
 | Sulander Santtu | h3916@student.jamk.fi | mediatekniikka, IDM13 | - | :-1: |
 | Jokinen Lasse | h4273@student.jamk.fi | mediatekniikka, IDM13S1 | - | :-1: |

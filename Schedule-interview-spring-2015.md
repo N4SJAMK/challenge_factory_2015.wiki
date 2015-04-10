@@ -1,4 +1,10 @@
 
+#Location & Schedules
+
+Interviews are done at D555
+
+
+
 | Name | Email | Unit | When | Done?  |
 | :------: | :-------: | :-------: | :-------: | :-------: |
 | Sulander Santtu | h3916@student.jamk.fi | mediatekniikka, IDM13 | - | :-1: |

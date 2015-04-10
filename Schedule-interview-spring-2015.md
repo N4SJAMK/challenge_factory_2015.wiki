@@ -9,7 +9,7 @@ Interviews are done at D555
 | :------: | :-------: | :-------: | :-------: | :-------: |
 | Sulander Santtu | h3916@student.jamk.fi | mediatekniikka, IDM13 | - | :-1: |
 | Jokinen Lasse | h4273@student.jamk.fi | mediatekniikka, IDM13S1 | - | :-1: |
-| Janne Kuukkanen | h3387@student.jamk.fi | ohjelmistotekniikka | - | :-1: |
+| Janne Kuukkanen | h3387@student.jamk.fi | ohjelmistotekniikka | Wednesday 10:15. | :-1: |
 | Aatu Pitkänen | g3315@student.jamk.fi | | Wednesday 09:15 | :-1: |
 | Joni Huttunen | g3217@student.jamk.fi | | - | :-1: |
 | Sami Singh | samuli@alajarvela.net | mediatekniikka, IDM12S1 | Tuesday 13:45 | :-1: |

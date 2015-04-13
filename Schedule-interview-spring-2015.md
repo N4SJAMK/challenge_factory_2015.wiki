@@ -19,7 +19,7 @@ Interviews are done at D555
 | Jokinen Lasse | h4273@student.jamk.fi | mediatekniikka, IDM13S1 | - | :-1: |
 | Antti Pietiläinen | H9552@student.jamk.fi | tietoverkkotekniikka | Wednesday 12:45 | :-1: |
 | Joni Huttunen | g3217@student.jamk.fi | - | Wednesday 13:15 | :-1: |
-| Riku Ojala | F6817@student.jamk.fi | - | Wednesday 13:45 | :-1: |
+| Riku Ojala | F6817@student.jamk.fi | - | Later | :-1: |
 
 Proposed time slots for Tuesday 14.4.2015 !
 

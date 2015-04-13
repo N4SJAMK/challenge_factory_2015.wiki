@@ -10,6 +10,7 @@ Interviews are done at D555
 | Arttu Henell | G3073@student.jamk.fi | IIO11S1 | Tuesday 9:15 | :-1: |
 | Sulander Santtu | h3916@student.jamk.fi | mediatekniikka, IDM13 | Tuesday 10:45 | :-1: |
 | Mikko Pöyhönen | G7811@student.jamk.fi  | verkkotekniikka | Tuesday 11:15 | :-1: |
+| Arttu Isopahkala | g8263@student.jamk.fi | mediatekniikka, IDM13 | Tuesday 12:15 | :-1: |
 | Sami Singh | samuli@alajarvela.net | mediatekniikka, IDM12S1 | Tuesday 13:45 | :-1: |
 | Aatu Pitkänen | g3315@student.jamk.fi | | Wednesday 09:15 | :-1: |
 | Matti, Jokitulppo | g8049@student.jamk.fi | - | Wednesday 9:45 | :-1: |

@@ -8,6 +8,7 @@ Interviews are done at D555
 | Name | Email | Unit | When | Done?  |
 | :------: | :-------: | :-------: | :-------: | :-------: |
 | Arttu Henell | G3073@student.jamk.fi | IIO11S1 | Tuesday 9:15 | :+1: |
+| Jokinen Lasse | h4273@student.jamk.fi | mediatekniikka, IDM13S1 | Tuesday 9:45-10:15 | :-1: |
 | Sulander Santtu | h3916@student.jamk.fi | mediatekniikka, IDM13 | Tuesday 10:45 | :-1: |
 | Mikko Pöyhönen | G7811@student.jamk.fi  | verkkotekniikka | Tuesday 11:15 | :-1: |
 | Arttu Isopahkala | g8263@student.jamk.fi | mediatekniikka, IDM13 | Tuesday 12:15 | :-1: |
@@ -17,7 +18,7 @@ Interviews are done at D555
 | Janne Kuukkanen | h3387@student.jamk.fi | ohjelmistotekniikka | Wednesday 10:15 | :-1: |
 | Iiro Surakka | g8408@student.jamk.fi​  | ohjelmistotekniikka | Wednesday 10:45 | :-1: |
 | Teemu Kontio | g2710@student.jamk.fi | ohjelmistotekniikka | Wednesday 12:15 | :-1: |
-| Jokinen Lasse | h4273@student.jamk.fi | mediatekniikka, IDM13S1 | - | :-1: |
+
 | Antti Pietiläinen | H9552@student.jamk.fi | tietoverkkotekniikka | Wednesday 12:45 | :-1: |
 | Joni Huttunen | g3217@student.jamk.fi | - | Wednesday 13:15 | :-1: |
 | Riku Ojala | F6817@student.jamk.fi | - | Later | :-1: |

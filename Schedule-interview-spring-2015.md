@@ -15,7 +15,7 @@ Interviews are done at D555
 | 15 | Riku Ojala | F6817@student.jamk.fi | - | Tuesday 15:45 | :+1: |
 | 8 | Aatu Pitkänen | g3315@student.jamk.fi | | Wednesday 09:15 | :+1: |
 | 9 | Matti, Jokitulppo | g8049@student.jamk.fi | - | Wednesday 9:45 | :+1: |
-| 10 | Janne Kuukkanen | h3387@student.jamk.fi | ohjelmistotekniikka | Wednesday 10:15 | :-1: |
+| 10 | Janne Kuukkanen | h3387@student.jamk.fi | ohjelmistotekniikka | Wednesday 10:15 | :+1: |
 | 11 | Iiro Surakka | g8408@student.jamk.fi​  | ohjelmistotekniikka | Wednesday 10:45 | :-1: |
 | 5 | Arttu Isopahkala | g8263@student.jamk.fi | mediatekniikka, IDM13 | Wednesday 11:15 | :-1: |
 | 12 | Teemu Kontio | g2710@student.jamk.fi | ohjelmistotekniikka | Wednesday 12:15 | :-1: |

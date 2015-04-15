@@ -20,8 +20,8 @@ Interviews are done at D555
 | 5 | Arttu Isopahkala | g8263@student.jamk.fi | mediatekniikka, IDM13 | Wednesday 11:15 | :-1: |
 | 12 | Teemu Kontio | g2710@student.jamk.fi | ohjelmistotekniikka | Wednesday 12:15 | :-1: |
 | 13 | Antti Pietiläinen | H9552@student.jamk.fi | tietoverkkotekniikka | Wednesday 12:45 | :-1: |
-| 14 | Joni Huttunen | g3217@student.jamk.fi | - | Wednesday 15:30 | :-1: |
 | 2 | Jokinen Lasse | h4273@student.jamk.fi | mediatekniikka, IDM13S1 | | :+1: |
+| 14 | Joni Huttunen | g3217@student.jamk.fi | - | Wednesday 15:30 | :-1: |
 
 
 Proposed time slots for Tuesday 14.4.2015 !

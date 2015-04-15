@@ -12,6 +12,7 @@ Interviews are done at D555
 | 4 | Mikko Pöyhönen | G7811@student.jamk.fi  | verkkotekniikka | Tuesday 11:15 | :+1: |
 | 6 | Sami Singh | samuli@alajarvela.net | mediatekniikka, IDM12S1 | Tuesday 13:45 | :+1: |
 | 7 | Niko Lehtovirta | g3202@student.jamk.fi | ohjelmistotekniikka | Tuesday 14:15 | :+1: |
+| 15 | Riku Ojala | F6817@student.jamk.fi | - | Tuesday 14:15 | :-1: |
 | 8 | Aatu Pitkänen | g3315@student.jamk.fi | | Wednesday 09:15 | :-1: |
 | 9 | Matti, Jokitulppo | g8049@student.jamk.fi | - | Wednesday 9:45 | :-1: |
 | 10 | Janne Kuukkanen | h3387@student.jamk.fi | ohjelmistotekniikka | Wednesday 10:15 | :-1: |
@@ -20,7 +21,6 @@ Interviews are done at D555
 | 12 | Teemu Kontio | g2710@student.jamk.fi | ohjelmistotekniikka | Wednesday 12:15 | :-1: |
 | 13 | Antti Pietiläinen | H9552@student.jamk.fi | tietoverkkotekniikka | Wednesday 12:45 | :-1: |
 | 14 | Joni Huttunen | g3217@student.jamk.fi | - | Wednesday 13:15 | :-1: |
-| 15 | Riku Ojala | F6817@student.jamk.fi | - | Later | :-1: |
 | 2 | Jokinen Lasse | h4273@student.jamk.fi | mediatekniikka, IDM13S1 | | :+1: |
 
 

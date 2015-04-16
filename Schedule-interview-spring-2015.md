@@ -22,8 +22,8 @@ Interviews are done at D555
 | 13 | Antti Pietiläinen | H9552@student.jamk.fi | tietoverkkotekniikka | Wednesday 12:45 | :+1: |
 | 2 | Jokinen Lasse | h4273@student.jamk.fi | mediatekniikka, IDM13S1 | Wednesday 13:15 | :-1: |
 | 14 | Joni Huttunen | g3217@student.jamk.fi | - | Wednesday 15:30 | :+1: |
-| 16 | Tommi Honkonen  |g8482@student.jamk.fi | Thursday 15:15 | :-1: |
-| 16 | Lasse Jokinen | h4273@student.jamk.fi | Thursday 15:40 | :-1: |
+| 16 | Tommi Honkonen  |g8482@student.jamk.fi  | - | Thursday 15:15 | :-1: |
+| 16 | Lasse Jokinen | h4273@student.jamk.fi | - | Thursday 15:40 | :-1: |
 
 Proposed time slots for Tuesday 14.4.2015 !
 

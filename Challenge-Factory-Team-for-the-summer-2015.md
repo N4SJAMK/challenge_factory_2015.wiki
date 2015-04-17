@@ -2,7 +2,7 @@
 | Id | Name | Email | Unit | When | Done?  |
 | :---: | :------: | :-------: | :-------: | :-------: | :-------: |
 | 1 | Arttu Henell | G3073@student.jamk.fi | IIO11S1 | - | :+1: |
-| 2 | Jokinen Lasse | h4273@student.jamk.fi | mediatekniikka, IDM13S1 | - | :-1: |
+| 2 | Jokinen Lasse | h4273@student.jamk.fi | mediatekniikka, IDM13S1 | - | :+1: |
 | 3 | Sulander Santtu | h3916@student.jamk.fi | mediatekniikka, IDM13 | - | :+1: |
 | 4 | Mikko Pöyhönen | G7811@student.jamk.fi  | verkkotekniikka | - | :+1: |
 | 5 | Arttu Isopahkala | g8263@student.jamk.fi | mediatekniikka, IDM13 | - | :+1: |

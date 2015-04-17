@@ -14,9 +14,6 @@
 | 11 | Iiro Surakka | g8408@student.jamk.fi​  | ohjelmistotekniikka | - | :+1: |
 | 12 | Teemu Kontio | g2710@student.jamk.fi | ohjelmistotekniikka | - | :+1: |
 | 14 | Joni Huttunen | g3217@student.jamk.fi | ohjelmistotekniikka | - | :+1: |
-| 15 | Tommi Honkonen  |g8482@student.jamk.fi  | mediatekniikka | - | :-1: |
-| 16 | Lasse Jokinen | h4273@student.jamk.fi | mediatekniikka | - | :-1: |
+| 15 | Tommi Honkonen  |g8482@student.jamk.fi  | mediatekniikka | - | :+1: |
+| 16 | Lasse Jokinen | h4273@student.jamk.fi | mediatekniikka | - | :+1: |
 
-
-
-| 15 | Riku Ojala | F6817@student.jamk.fi | - | Tuesday 15:45 | :+1: |

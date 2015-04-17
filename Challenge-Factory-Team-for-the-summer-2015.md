@@ -1,5 +1,6 @@
 ## 2015 Team has been selected!
 
+![](http://images5.fanpop.com/image/photos/29000000/Lego-Star-Wars-Characters-lego-star-wars-29019162-800-600.jpg)
 
 | Id | Name | Email | Unit | Competences | Interviewed | period |
 | :---: | :------: | :-------: | :-------: | :-------: | :-------: | :------:| 

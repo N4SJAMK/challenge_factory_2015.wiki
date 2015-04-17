@@ -14,9 +14,12 @@
       - It should be possible to 'rollback' to a state, client only?
     - Show user activity more clearly
   - Improve the routing of the application
-    - The application is just a function of its state
+    - The application is just a function of its state, the routing should reflect that.
   - IE9+ Support
   - Localization - i18n
+    - This should be fairly trivial to implement
+  - Help "Layer" / "Overlay" / Whatever
+    - The user should be able to click a button or something which would toggle on an overlay that shows information on the various interactables in the application. This overlay can change from view to view.
   - Export in some arbitrary plaintext format
   - Zooming in the application should be possible with `iScroll`.
 

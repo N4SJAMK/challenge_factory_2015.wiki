@@ -18,7 +18,6 @@
 | 12 | Teemu Kontio | g2710@student.jamk.fi | ohjelmistotekniikka | F+B+A+W | :+1: | 13.5.-31.7.2015 |
 | 14 | Joni Huttunen | g3217@student.jamk.fi | ohjelmistotekniikka | B+A+W | :+1: | 13.5.-31.7.2015 |
 | 15 | Tommi Honkonen  |g8482@student.jamk.fi  | mediatekniikka | W+M+S+V | :+1: | 13.5.-31.7.2015 |
-| 16 | Lasse Jokinen | h4273@student.jamk.fi | mediatekniikka | F+W | :+1: | 13.5.-31.7.2015 |
 
 F= Front, W = Generic Web,B= Backend, S= Some, M=Generic media, A=Automation, V=Video
 

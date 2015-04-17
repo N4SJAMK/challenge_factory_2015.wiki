@@ -23,7 +23,7 @@
   - Export in some arbitrary plaintext format.
   - Zooming in the application should be possible with iScroll.
 
-  ### Contriboard Testing Challenges 
+### Contriboard Testing Challenges 
   - Automated Browser Testing
     - Especially on IE, do we need to use something like BrowserStack
 

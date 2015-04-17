@@ -1,7 +1,7 @@
 
 | Id | Name | Email | Unit | Misc | Competences | period |
 | :---: | :------: | :-------: | :-------: | :-------: | :-------: | :------:| 
-| 1 | Arttu Henell | G3073@student.jamk.fi | IIO11S1 | T+D+A | :+1: | 13.5.-31.7.2015 |
+| 1 | Arttu Henell | G3073@student.jamk.fi | ohjelmistotekniikka,IIO11S1 | T+D+A | :+1: | 13.5.-31.7.2015 |
 | 2 | Jokinen Lasse | h4273@student.jamk.fi | mediatekniikka, IDM13S1 | F+M+W | :+1: | 13.5.-31.7.2015 |
 | 3 | Sulander Santtu | h3916@student.jamk.fi | mediatekniikka, IDM13 | F+W | :+1: | 13.5.-31.7.2015 |
 | 4 | Mikko Pöyhönen | G7811@student.jamk.fi  | verkkotekniikka | N+D+A | :+1: | 13.5.-31.7.2015 |

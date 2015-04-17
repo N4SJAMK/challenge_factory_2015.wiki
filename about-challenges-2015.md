@@ -8,7 +8,7 @@
   * Contriboard porting on micro service platform (Digia)
   * Model Based regression testing in practice (QAutomate & fMBT)
 
-  ### Contriboard Development Challenges
+### Contriboard Development Challenges
   - Make user aware of what's happening
     - Show a stream of Events
       - It should be possible to 'rollback' to a state, client only?

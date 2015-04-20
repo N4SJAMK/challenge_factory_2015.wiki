@@ -23,6 +23,8 @@
     - The user should be able to click a button or something which would toggle on an overlay that shows information on the various interactables in the application. This overlay can change from view to view.
   - Export in some arbitrary plaintext format.
   - Zooming in the application should be possible with iScroll.
+  - Markdown support.
+  - Change size of the board.
 
 ### Contriboard Testing Challenges 
   - Automated Browser Testing

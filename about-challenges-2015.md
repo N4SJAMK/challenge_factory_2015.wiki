@@ -15,6 +15,7 @@
     - Show user activity more clearly
   - Improve the routing of the application
     - The application is just a function of its state, the routing should reflect that.
+  - After the above has been implemented, we could implement a 'presentation' view for the board, presenting the tickets in a small 'presentation' of sorts. Think something like ... [] .. [ ] .. [] ... 
   - IE9+ Support
   - Localization - i18n
     - This should be fairly trivial to implement

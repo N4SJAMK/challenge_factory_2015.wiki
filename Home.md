@@ -1,9 +1,11 @@
 # Challenge Factory 2015
 
-## Current Progress 
 
- 
-   [Interviews face to face](Schedule-interview-spring-2015) 
+  * Interviews done!
+  * Selected members for summer 2015 [here](
+
+
+
  
 Questions? 
 

@@ -25,6 +25,8 @@
   - Zooming in the application should be possible with iScroll.
   - Markdown support.
   - Change size of the board.
+  - For backend implementing various schema enhancements is a relatively big priority
+    - If we have to edit, or even redesign some of the schemas we need to be able to run some sort of conversion scripts against our DB so that existing data does not break.
 
 ### Contriboard Testing Challenges 
   - Automated Browser Testing

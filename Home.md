@@ -11,6 +11,7 @@
 
 ## About Challenges 
 
+  * [Challenges for Summer 2015](about-challenges-2015)
 
 # Links
 

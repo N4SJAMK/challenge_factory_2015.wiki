@@ -3,7 +3,11 @@
 
   * Interviews done!
   * Selected members for summer 2015 [here](Challenge-Factory-Team-for-the-summer-2015)
- 
+
+## Next Steps
+
+  * We try to arrange meet together before wappu :)
+  *  
 
 ## Reading for you ! 
 

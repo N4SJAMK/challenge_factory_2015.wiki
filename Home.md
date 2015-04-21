@@ -13,7 +13,7 @@
 
   * [Challenges for Summer 2015](about-challenges-2015)
 
-# Links
+# Important Links
 
   * [N4S@JAMK Home pages](http://n4sjamk.github.io)
   * [Challenge Factory official pages](http://n4sjamk.github.io/challenge-factory)
@@ -21,7 +21,4 @@
   * [Digile N4S](http://n4s.fi)
   * [Työharjoittelusta](http://studyguide.jamk.fi/fi/opinto-opas-amk/Opiskelu/Harjoittelu/)
   
-# Challenge yourself in Challenge factory !!
-
-![](https://openclipart.org/image/400px/svg_to_png/182910/Monkey%20Killer.png)
 

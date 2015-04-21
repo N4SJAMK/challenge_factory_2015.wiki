@@ -30,7 +30,9 @@
 
 ### Contriboard Testing Challenges 
   - Automated Browser Testing
-    - Especially on IE, do we need to use something like BrowserStack
+    - Especially on IE, do we need to use something like BrowserStack?
+  - React Component testing, JSDOM?
+    - Components are just a function of their props and state, and we should really try and cut down on the state on these components, so we can have more 'pure' components.
 
 ## Corolla enhancements 
 

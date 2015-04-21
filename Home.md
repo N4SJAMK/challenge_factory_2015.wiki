@@ -2,31 +2,11 @@
 
 
   * Interviews done!
-  * Selected members for summer 2015 [here](
+  * Selected members for summer 2015 [here](Challenge-Factory-Team-for-the-summer-2015)
 
 
 
  
-Questions? 
-
-  * No Money no honey? A: Yes there is no money offered, but a great team and lot of learning! 
-  * Do I get any ECTs ? A: Yes of course! This is a traineeship, but it's not open for everyone
-  * How to get in? A: Send a mail to contact persons below, N4S@JAMK-team will invite you to interview, Team will deside who will be joining us for a summer period!
-
-Challenges ?
-
-  * [List of Challenges](about-challenges-2015)
-
-Contact:
-
-Marko.rintamaki@jamk.fi & Jouni.huotari@jamk.fi
-
-Simple Process: 
-  * If you are interest send mail to official contacts. 
-  * N4S@JAMK-team will arrange interview session 
-  * We will select 10-15 people for Challenge Factory 2015
-  *
-
 Current Challenges:
 
   * How to get service development running in the (Digia, Q-Factory, N4S@JAMK)

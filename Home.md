@@ -8,7 +8,7 @@
 ## Next Steps
 
   * We try to arrange meet together before wappu :)
-  * We will startup Challenge Factory Tuesday 12.4.2015!, Because there is "helatorstai" in same week.
+  * We will startup Challenge Factory Tuesday 12.5.2015!, Because there is "helatorstai" in same week.
   * Agenda for first week [Ramping up Challenge Factory 2015](ramping-up-cf2015)
 
 ## Reading for you ! 

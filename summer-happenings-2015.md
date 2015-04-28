@@ -16,7 +16,7 @@ N4S@JAMK & Challenge Factory tiimipäivä
 
 Challenge Factoryn sulkeminen
 
-## Teema: Älä mulle ala!
+## Teema: Älä mulle ala kettuileen!
 
   * Eli pidetään challenge factoryn sulkemistilaisuus
   * Tavoitteena arvioida tehtyä ja tulevaa syksyä 

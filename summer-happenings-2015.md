@@ -1,3 +1,9 @@
+# N4S@JAMK -projektin suunnitellut kesätapahtumat!
+
+Kerään tähän tietoa, mahdollisesti tulevista tapahtumistap projektin puitteissa..
+
+
+
 # CF Kettuketer 2015 
 
 N4S@JAMK & Challenge Factory tiimipäivä

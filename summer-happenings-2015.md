@@ -2,7 +2,7 @@
 
 N4S@JAMK & Challenge Factory tiimipäivä
 
-## Mitä kettua!?
+## Teema: Mitä kettua!?
 
   * Eli pidetään tiimipäivä 
   * Tavoitteena tutustua tiimin jäseniin
@@ -16,7 +16,7 @@ N4S@JAMK & Challenge Factory tiimipäivä
 
 Challenge Factoryn sulkeminen
 
-## Älä mulle ala!
+## Teema: Älä mulle ala!
 
   * Eli pidetään challenge factoryn sulkemistilaisuus
   * Tavoitteena arvioida tehtyä ja tulevaa syksyä 

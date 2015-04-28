@@ -2,21 +2,25 @@
 
   * 5.6.2015
 
-# Mitä kettua!?
+## Mitä kettua!?
 
   * Eli pidetään tiimipäivä 
+  * Tavoitteena tutustua tiimin jäseniin
   * Ehdotus 5.6.2015 Klo 12:00 ->
   * Syömään, Biljardi, keikka? (muita vaihtoehtoja) 
+  * N4S@JAMK-tiimi + Challenge Factory + Inssityöntekijät
 
 
 
 # Kaunailta 2015 - Challenge Factoryn sulkeminen
 
-# Älä mulle ala!
+## Älä mulle ala!
 
-  * Eli pidetään challenge factoryn sulkemistilaisuus 
+  * Eli pidetään challenge factoryn sulkemistilaisuus
+  * Tavoitteena arvioida tehtyä ja tulevaa syksyä 
   * Ehdotus To 30.7.2015 Klo 12:00 ->
   * Syödään ja saunotaan?
+  * N4S@JAMK-tiimi + Challenge Factory + Inssityöntekijät
 
  
 

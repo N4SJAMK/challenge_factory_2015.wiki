@@ -12,7 +12,7 @@ N4S@JAMK & Challenge Factory tiimipäivä
 
 
 
-# CF Kaunailta 2015 - 
+# CF Kaunailta 2015  
 
 Challenge Factoryn sulkeminen
 

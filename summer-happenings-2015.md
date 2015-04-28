@@ -1,6 +1,6 @@
-# Kettuketer 2015 - Challenge Factory tiimipäivä
+# CF Kettuketer 2015 
 
-  * 5.6.2015
+N4S@JAMK & Challenge Factory tiimipäivä
 
 ## Mitä kettua!?
 
@@ -12,7 +12,9 @@
 
 
 
-# Kaunailta 2015 - Challenge Factoryn sulkeminen
+# CF Kaunailta 2015 - 
+
+Challenge Factoryn sulkeminen
 
 ## Älä mulle ala!
 

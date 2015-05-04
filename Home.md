@@ -2,7 +2,7 @@
 
 (In Finnish :) )
 
-  * Muista täyttää ASIO:oon harjoittelusuunnitelma. Työnkuvauksessa voit käyttää teemoja (palvelukehitys,  contriboard, testausautomaatio, pilviinfra, DevOps tiimi)
+  * Muista täyttää ASIO:oon harjoittelusuunnitelma. Työnkuvauksessa voit käyttää teemoja (palvelukehitys, Contriboard-tuote, testausautomaatio, pilviinfra, DevOps tiimi)
   * Yleisen kiireen vuoksi emme järjestä erillistä ryhmähaastattelua vaan aloitamme työskentelyn ensiviikon tiistaina!
   * Perjantai 15.5.2015 on etätyöpäivä eli tiistain ja keskiviikon perehdytysmateriaaliin voi tutustua kotona. (Mikään ei estä tulemista paikalle fyysisesti)
   * Jos olet hakemassa työtä myös muualta, niin hoida se prosessi rauhassa. Tule kuitenkin paikalle perehdytyspäiville, niin pääset käsitykseen mitä on tulossa..

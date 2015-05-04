@@ -10,14 +10,12 @@
 
 
   * 
-  * Selected members for summer 2015 [here](Challenge-Factory-Team-for-the-summer-2015)
-  * [Guide to new team member](https://www.dropbox.com/s/wg5eld4t8ak1x6v/guide%20for%20new%20team%20member%20%C2%B7%20N4SJAMK_documentation%20Wiki.pdf?dl=0)
-
-  * [How to get keys](keys-for-rooms)
-
+  * 
 ## Next Steps
 
-  * We try to arrange meet together before wappu :)
+  * Selected members for summer 2015 [here](Challenge-Factory-Team-for-the-summer-2015)
+  * [Guide to new team member](https://www.dropbox.com/s/wg5eld4t8ak1x6v/guide%20for%20new%20team%20member%20%C2%B7%20N4SJAMK_documentation%20Wiki.pdf?dl=0)
+  * [How to get keys](keys-for-rooms)
   * We will startup Challenge Factory Tuesday 12.5.2015!, Because there is "helatorstai" in same week.
   * Agenda for first week [Ramping up Challenge Factory 2015](ramping-up-cf2015)
 

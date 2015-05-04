@@ -32,6 +32,16 @@ We will start Tuesday 12.4.2015 at class room D407 at 9:15 ->
   * Remote day? 
  
 
+## Monday 18.5.2015
+
+  * Scrum Intro
+  * Using Trello & Kanban
+  * 
+
+## Tuesday 19.5.2015
+
+  * Review
+  * Planning 8?
 
 
 

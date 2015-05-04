@@ -15,9 +15,8 @@ We will start Tuesday 12.4.2015 at class room D407 at 9:15 ->
 
 ## Wednesday 
 
-  * Practices continue
   * Reportronic intro
-  * Scrum intro 
+  * Practices continue
   * Technology intros
 
 

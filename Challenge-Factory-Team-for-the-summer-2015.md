@@ -17,7 +17,7 @@
 | 12 | Teemu Kontio | g2710@student.jamk.fi | ohjelmistotekniikka | F+B+A+W | :+1: | 12.5.-31.7.2015 |
 | 13 | Joni Huttunen | g3217@student.jamk.fi | ohjelmistotekniikka | B+A+W | :+1: | 12.5.-31.7.2015 |
 | 14 | Tommi Honkonen  |g8482@student.jamk.fi  | mediatekniikka | W+M+S+V | :+1: | 12.5.-31.7.2015 |
-| 15 | Sampo Lamminsalo | f6493@student.jamk.fi​  | ohjelmistotekniikka | M+A+F | :+1: | 12.5.-31.7.2015 |
+| 15 | Sampo Lamminsalo | f6493@student.jamk.fi​  | Thesis Worker! ohjelmistotekniikka | M+A+F | :+1: | 12.5.-31.7.2015 |
 F= Front, W = Generic Web,B= Backend, S= Some, M=Generic media, A=Automation, V=Video
 
 ## When Challenge Factory starts up?

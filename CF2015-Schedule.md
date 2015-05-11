@@ -20,7 +20,7 @@ We will start 0915 in room D407.
   - Contriboard technologies
 
 ## Thursday
-Holiday. Don't show up to work.
+Holiday. [Don't show up to work.](http://40.media.tumblr.com/tumblr_lmsgyqjK371qamv8to1_500.jpg)
 
 ## Friday
 Possibly a remote day as well, if you want to, you can show up.

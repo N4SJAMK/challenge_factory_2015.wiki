@@ -6,8 +6,9 @@ We will start 0915 in room D407.
 - Introduction to CF2015
 - Meeting the N4S@JAMK team
 - CF2015 practices
+  - Trello ,Flowdock
   - Working times, coffee, ????
-- Contracts (Narsu), creating GitHub accounts
+- Contracts (Narsu), creating GitHub accounts, Trello, Flowdock
 - Office building, computer installation
   
 

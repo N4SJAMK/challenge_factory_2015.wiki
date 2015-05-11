@@ -5,15 +5,16 @@ We will start 0915 in room D407.
 
 - Introduction to CF2015
 - Meeting the N4S@JAMK team
+- CF2015 practices
+  - Working times, coffee, ????
 - Contracts (Narsu), creating GitHub accounts
 - Office building, computer installation
   
 
 ## Wednesday 
 - Reportronic introduction
-- CF2015 practices
-  - Working times, coffee, ????
-- Technology introduction
+- CF2015 practices continues
+ - Technology introduction
   - Git, GitHub
   - Contriboard technologies
 

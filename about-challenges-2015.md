@@ -1,12 +1,25 @@
 
 # Challenges on table..
 
-## Development, Deployment and Testing
+
+## CONTRIBOARD: Growth, Development, Deployment and Testing
 
   * DevOps in practice (JAMK)
   * Contriboard Development & Deployment (JAMK)
   * Contriboard porting on micro service platform (Digia)
   * Model Based regression testing in practice (QAutomate & fMBT)
+  * Enhancing Contriboard visibility
+  * Twitter+ Facebook + Linkedin  ?
+  * How to get more fans ?  
+
+## COROLLA: Corolla enhancements 
+
+  * Testlink  (Github integration)
+  * Robot Framework online tester & hubot integration
+  * JENKINS 
+
+
+
 
 ### Contriboard Development Challenges
   - Make user aware of what's happening
@@ -34,8 +47,3 @@
   - React Component testing, JSDOM?
     - Components are just a function of their props and state, and we should really try and cut down on the state on these components, so we can have more 'pure' components.
 
-## Corolla enhancements 
-
-  * Testlink  (Github integration)
-  * Robot Framework online tester & hubot integration
-  * JENKINS 

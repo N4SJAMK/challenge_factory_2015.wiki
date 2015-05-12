@@ -16,9 +16,6 @@
 
   * Testlink  (Github integration)
   * Robot Framework online tester & hubot integration
-  * JENKINS 
-
-
 
 
 ### Contriboard Development Challenges

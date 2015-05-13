@@ -1,7 +1,7 @@
 | Name | Email | Phone number | Social media (if you want) |
 | :------: | :-------: | :-------: | :-------: | 
 | Arttu Henell | G3073@student.jamk.fi | 
-| Tommi Honkonen  |g8482@student.jamk.fi  | 
+| Tommi Honkonen  |g8482@student.jamk.fi  | 050 9114693 |
 | Arttu Isopahkala | g8263@student.jamk.fi |
 | Matti Jokitulppo | g8049@student.jamk.fi |
 | Lasse Jokinen | h4273@student.jamk.fi | 

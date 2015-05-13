@@ -2,7 +2,7 @@
 | :------: | :-------: | :-------: | :-------: | 
 | Arttu Henell | G3073@student.jamk.fi | 
 | Tommi Honkonen  |g8482@student.jamk.fi  | 050 9114693 |
-| Arttu Isopahkala | g8263@student.jamk.fi |
+| Arttu Isopahkala | arttu.isopahkala@hotmail.com | 040 415 2744 |
 | Matti Jokitulppo | g8049@student.jamk.fi |
 | Lasse Jokinen | h4273@student.jamk.fi | 
 | Teemu Kontio | teemutemetzkontio@gmail.com | 

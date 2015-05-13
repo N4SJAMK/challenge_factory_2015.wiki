@@ -9,7 +9,7 @@
 | Janne Kuukkanen | h3387@student.jamk.fi |
 | Sampo Lamminsalo | f6493@student.jamk.fi​  | 
 | Niko Lehtovirta | g3202@student.jamk.fi | 
-| Aatu Pitkänen | g3315@student.jamk.fi | 
+| Aatu Pitkänen | g3315@student.jamk.fi | 050 432 2666 |
 | Mikko Pöyhönen | G7811@student.jamk.fi  |
 | Sami Singh | samuli@alajarvela.net | 040 410 8976 | @alajarvela
 | Santtu Sulander | h3916@student.jamk.fi |

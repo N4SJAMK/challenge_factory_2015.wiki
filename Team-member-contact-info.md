@@ -5,7 +5,7 @@
 | Arttu Isopahkala | g8263@student.jamk.fi |
 | Matti Jokitulppo | g8049@student.jamk.fi |
 | Lasse Jokinen | h4273@student.jamk.fi | 
-| Teemu Kontio | g2710@student.jamk.fi | 
+| Teemu Kontio | teemutemetzkontio@gmail.com | 
 | Janne Kuukkanen | h3387@student.jamk.fi |
 | Sampo Lamminsalo | f6493@student.jamk.fi​  | 
 | Niko Lehtovirta | g3202@student.jamk.fi | 

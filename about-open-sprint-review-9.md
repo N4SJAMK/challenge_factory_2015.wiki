@@ -8,6 +8,10 @@ Tervetuloa N4S@JAMK-projektin avoimeen (Sprint9) katselmointitilaisuuteen!
 
 Tiimin päätehtävä on ollut tutkia ja kehittää prosessimalli ja toimintatapa, joka soveltuu nopeaan jatkuvan julkisun malliin (Continuous Delivery). Käytämme työskentelyn pohjana ryhmän kehittämää ja kasaamaa ["Corolla"](http://www.n4s.fi/2015magazine/article9/)-työkaluketjua. Tämän työympäristön avulla on kehitetty open source palvelu nimeltä [Contriboard](http://n4sjamk.github.io/contriboard/). 
 
+## Milloin ?
+
+Tiistaina 2.6.2015
+Tilassa: Dxxx
 
 ## Miksi ?
 
@@ -16,3 +20,7 @@ Tavoitteena tällä kaikella on tuottaa tietämystä miten hommat kannattaa tehd
 ## Mitä minä hyödyn tästä? 
 
 Tule oppimaan ja "nyysimään" ideoita ja osaajia!
+
+
+Tervetuloa!
+N4S@JAMK + Challenge Factory

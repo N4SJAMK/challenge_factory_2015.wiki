@@ -17,7 +17,7 @@ No perskeles! Miten pääsen mukaan!?
 
 ## Kuka muka?
 
-[N4S@JAMK](http://n4sjamk.github.io) projektiryhmä on osa [N4S](http://n4s.fi)-tutkimusohjelmaa. Tänä kesänä olemme vahvistaneet projektiryhmään aiempien vuosien tapaan opiskelija voimilla. Tätä täydennysjoukkoa kutsumme nimeltä "Challenge Factory"-tiimi.
+[N4S@JAMK](http://n4sjamk.github.io) projektiryhmä on osa [N4S](http://n4s.fi)-tutkimusohjelmaa. Tänä kesänä olemme vahvistaneet projektiryhmään aiempien vuosien tapaan opiskelija voimilla. Tätä täydennysjoukkoa kutsumme nimeltä "[Challenge Factory](http://n4sjamk.github.io/challenge-factory.html)"-tiimi.
 Löydät jo aiemmempia tekemisiämme [täältä](http://n4sjamk.github.io/challenge-factory)
 
 ![](https://www.dropbox.com/s/4blwbpw3u2u8cnh/kuvakollaasi.jpg?dl=1)

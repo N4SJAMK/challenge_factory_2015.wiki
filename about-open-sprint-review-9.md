@@ -6,7 +6,7 @@ Tervetuloa N4S@JAMK-projektin avoimeen (Sprint9) katselmointitilaisuuteen!
 
 
 
-[N4S@JAMK](http://n4sjamk.github.io) projekti ryhmä on osa [N4S](http://n4s.fi)-tutkimusohjelmaa. Tänä kesänä olemme vahvistaneet projektiryhmään aiemmpien vuosien tapaan opiskelija voimilla. 
+[N4S@JAMK](http://n4sjamk.github.io) projektiryhmä on osa [N4S](http://n4s.fi)-tutkimusohjelmaa. Tänä kesänä olemme vahvistaneet projektiryhmään aiemmpien vuosien tapaan opiskelija voimilla. 
 
 ## Mitä ?
 

@@ -19,11 +19,11 @@ Tilassa: Dxxx
 
 ## Miksi ?
 
-Tavoitteena tällä kaikella on tuottaa tietämystä miten hommat kannattaa tehdä nykypäivän työvälineillä ja miten asioita voidaan tehdä nopeasti
+Tavoitteena tällä kaikella on tuottaa tietämystä miten hommat kannattaa tehdä nykypäivän työvälineillä ja miten asioita voidaan tehdä nopeasti. Voitte myös tutustua käytettyihin tekniikoihin ja toimintatapoihin.
 
 ## Mitä minä hyödyn tästä? 
 
-Tule oppimaan ja "nyysimään" ideoita ja osaajia!
+NYT ON TUHANNEN EURON PAIKKA! Tule oppimaan ja "nyysimään" ideoita ja osaajia!
 
 ## Osallistuminen ?
 

@@ -6,7 +6,8 @@ Tervetuloa N4S@JAMK-projektin avoimeen ([Sprint 9](http://searchsoftwarequality.
 
 
 
-[N4S@JAMK](http://n4sjamk.github.io) projektiryhmä on osa [N4S](http://n4s.fi)-tutkimusohjelmaa. Tänä kesänä olemme vahvistaneet projektiryhmään aiemmpien vuosien tapaan opiskelija voimilla. 
+[N4S@JAMK](http://n4sjamk.github.io) projektiryhmä on osa [N4S](http://n4s.fi)-tutkimusohjelmaa. Tänä kesänä olemme vahvistaneet projektiryhmään aiemmpien vuosien tapaan opiskelija voimilla. Tätä täydennys ryhmää kutsumme nimeltä "Challenge Factory".
+Löydät jo aiemmempia tekemisiämme [täältä](http://n4sjamk.github.io/challenge-factory)
 
 ## Mitä ?
 

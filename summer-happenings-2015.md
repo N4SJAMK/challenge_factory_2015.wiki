@@ -6,8 +6,14 @@ Kerään tähän tietoa, mahdollisesti tulevista tapahtumistap projektin puittei
 
 Pidämme yrityksille avoimen sprint katselmoinnin 2.6.2015 
 
-Alkaa 10:00 
-Tila D
+  * Alkaa 10:00    
+  * Tilassa DXXX
+
+[Review 9 Agenda](about-open-sprint-review-9)
+
+
+
+
 
 
 

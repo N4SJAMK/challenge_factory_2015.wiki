@@ -9,9 +9,11 @@ Tervetuloa N4S@JAMK-projektin avoimeen ([Sprint 9](http://searchsoftwarequality.
 [N4S@JAMK](http://n4sjamk.github.io) projektiryhmä on osa [N4S](http://n4s.fi)-tutkimusohjelmaa. Tänä kesänä olemme vahvistaneet projektiryhmään aiemmpien vuosien tapaan opiskelija voimilla. Tätä täydennys ryhmää kutsumme nimeltä "Challenge Factory".
 Löydät jo aiemmempia tekemisiämme [täältä](http://n4sjamk.github.io/challenge-factory)
 
+
 ## Mitä ?
 
 Tiimin päätehtävä on ollut tutkia ja kehittää prosessimalli ja toimintatapa, joka soveltuu nopeaan jatkuvan julkisun malliin (Continuous Delivery). Käytämme työskentelyn pohjana ryhmän kehittämää ja kasaamaa ["Corolla"](http://www.n4s.fi/2015magazine/article9/)-työkaluketjua. Tämän työympäristön avulla on kehitetty open source palvelu nimeltä [Contriboard](http://n4sjamk.github.io/contriboard/). 
+
 
 ## Milloin ?
 
@@ -24,14 +26,14 @@ Tavoitteena tällä kaikella on tuottaa tietämystä miten hommat kannattaa tehd
 
 Teknologioita:
 
-* [Corolla](
+* [Corolla](https://github.com/N4SJAMK/teamboard-meta/wiki/about-production-environment)
 * Scrumban
 * React, Node
 * Docker
 * Amazon
 * HAProxy
 * Mockups
-* 
+
 
 
 ## Mitä minä hyödyn tästä? 

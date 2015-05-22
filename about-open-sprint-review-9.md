@@ -6,6 +6,7 @@ Tervetuloa N4S@JAMK-projektin avoimeen ([Sprint 9](http://searchsoftwarequality.
   
 No perskeles! Miten pääsen mukaan!?
 
+![](https://openclipart.org/image/300px/svg_to_png/188374/bringinghome-the-turkey.png)
   * Lähetä viesti suoraan minulle marko.rintamaki@jamk.fi
   * Lisää itsesi ja towerisi nimi [doodle listaan](http://doodle.com/f25rhmipinqwc58g)! 
 

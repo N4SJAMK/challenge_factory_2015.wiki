@@ -55,15 +55,21 @@ Tule oppimaan ja "nyysimään" ideoita ja tapaamaan nykypäivän osaajia!
 
 ## Ryhmän tuottamia lopputöitä
 
-  * [Rapid design using web based UI design tools : Case: Contriboard
+  * [Rapid design using web based UI design tools : Case: Contriboard: 
 Sutinen, Heli](https://www.theseus.fi/handle/10024/86173)
 
+[Model-based acceptance testing as a part of continuous delivery : Case: Contriboard: 
+Matilainen, Petri](https://www.theseus.fi/handle/10024/86172)
+[Tietoturvanäkökohdat Amazon Elastic Compute Cloud käytössä: tapaus Contriboard
+Paananen, Joni](https://www.theseus.fi/handle/10024/89236)
 
 
 ## Osallistuminen ?
 
 Lähetä viesti suoraan minulle marko.rintamaki@jamk.fi
 Tai lisää nimesi [doodle listaan](http://doodle.com/f25rhmipinqwc58g)! 
+
+
 
 VOIT pyytää myös työtoweriasi osallistumaan puolestasi! Muista kuitenkin ilmoittautua! 
 

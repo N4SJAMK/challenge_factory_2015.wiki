@@ -38,6 +38,11 @@ Teknologioita:
 NYT ON TUHANNEN EURON PAIKKA! 
 Tule oppimaan ja "nyysimään" ideoita ja osaajia!
 
+[Tutustu ennakkoon tuotoksiimme github muodossa!](https://github.com/N4SJAMK)
+
+
+
+
 ## Osallistuminen ?
 
 Lähetä viesti suoraan minulle marko.rintamaki@jamk.fi

@@ -1,5 +1,7 @@
 Tervetuloa N4S@JAMK-projektin avoimeen ([Sprint 9](http://searchsoftwarequality.techtarget.com/definition/Scrum-sprint))katselmointitilaisuuteen!
 
+![](http://n4sjamk.github.io/contriboard/images/n4sjamk.png)
+
   * Paikka: ICT Dynamo, Piippukatu 2
   * Aika: Tiistaina 2.6.2015 alkaen 10:00 ->
   * Tila: D404
@@ -11,7 +13,7 @@ No perskeles! Miten pääsen mukaan!?
   * Lisää itsesi ja towerisi nimi [doodle listaan](http://doodle.com/f25rhmipinqwc58g)! 
 
 
-![](http://n4sjamk.github.io/contriboard/images/n4sjamk.png)
+
 
 ## Kuka muka?
 

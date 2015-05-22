@@ -43,6 +43,8 @@ Tule oppimaan ja "nyysimään" ideoita ja osaajia!
 Lähetä viesti suoraan minulle marko.rintamaki@jamk.fi
 Tai lisää nimesi [doodle listaan](http://doodle.com/f25rhmipinqwc58g)! 
 
+VOIT pyytää myös työtoweriasi osallistumaan puolestasi! Muista kuitenkin ilmoittautua! 
+
 
 Tervetuloa!
 N4S@JAMK + Challenge Factoryn puolesta

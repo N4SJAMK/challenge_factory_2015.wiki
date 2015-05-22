@@ -1,4 +1,4 @@
-Tervetuloa N4S@JAMK-projektin avoimeen (Sprint9) katselmointitilaisuuteen!
+Tervetuloa N4S@JAMK-projektin avoimeen ([Sprint 9](http://searchsoftwarequality.techtarget.com/definition/Scrum-sprint) katselmointitilaisuuteen!
 
 ![](http://n4sjamk.github.io/contriboard/images/n4sjamk.png)
 

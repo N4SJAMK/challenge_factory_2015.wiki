@@ -57,11 +57,12 @@ Tule oppimaan ja "nyysimään" ideoita ja tapaamaan nykypäivän osaajia!
 
   * [Rapid design using web based UI design tools : Case: Contriboard: 
 Sutinen, Heli](https://www.theseus.fi/handle/10024/86173)
-
-[Model-based acceptance testing as a part of continuous delivery : Case: Contriboard: 
+  * [Model-based acceptance testing as a part of continuous delivery : Case: Contriboard: 
 Matilainen, Petri](https://www.theseus.fi/handle/10024/86172)
-[Tietoturvanäkökohdat Amazon Elastic Compute Cloud käytössä: tapaus Contriboard
+  * [Tietoturvanäkökohdat Amazon Elastic Compute Cloud käytössä: tapaus Contriboard
 Paananen, Joni](https://www.theseus.fi/handle/10024/89236)
+  * [Kuormantasauksen soveltaminen
+Teamboard 2.0 -palvelussa, Jarmo Viinikanoja](https://www.theseus.fi/handle/10024/80577)
 
 
 ## Osallistuminen ?

@@ -2,6 +2,15 @@
 
 Kerään tähän tietoa, mahdollisesti tulevista tapahtumistap projektin puitteissa..
 
+# Open Sprint 9 Review 
+
+Pidämme yrityksille avoimen sprint katselmoinnin 2.6.2015 
+
+Alkaa 10:00 
+Tila D
+
+
+
 
 
 # CF Kettuketer 2015 

@@ -20,6 +20,8 @@ Tiimin päätehtävä on ollut tutkia ja kehittää prosessimalli ja toimintatap
 
 Contriboard on Open Source ratkaisu, jonka taustalta löytyy useita erittäin edistyneitä teknlogioita! Kannattaa käyttää hetki aikaa ja tutustua... 
 
+![](https://www.dropbox.com/s/8khwry36gs2lwxb/white-tablet-mockup_landingpage.jpg?dl=1)
+
 ![](https://www.dropbox.com/s/x55zsamn47buh26/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31.png?dl=1)
 
 

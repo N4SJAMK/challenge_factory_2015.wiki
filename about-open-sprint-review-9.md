@@ -23,7 +23,8 @@ Tavoitteena tällä kaikella on tuottaa tietämystä miten hommat kannattaa tehd
 
 ## Mitä minä hyödyn tästä? 
 
-NYT ON TUHANNEN EURON PAIKKA! Tule oppimaan ja "nyysimään" ideoita ja osaajia!
+NYT ON TUHANNEN EURON PAIKKA! 
+Tule oppimaan ja "nyysimään" ideoita ja osaajia!
 
 ## Osallistuminen ?
 
@@ -32,4 +33,5 @@ Tai lisää nimesi [doodle listaan](http://doodle.com/f25rhmipinqwc58g)!
 
 
 Tervetuloa!
-N4S@JAMK + Challenge Factory
+N4S@JAMK + Challenge Factoryn puolesta
+Marko "NarsuMan" Rintamäki

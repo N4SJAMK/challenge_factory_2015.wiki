@@ -1,6 +1,10 @@
 Tervetuloa N4S@JAMK-projektin avoimeen (Sprint9) katselmointitilaisuuteen!
 
+![](http://n4sjamk.github.io/contriboard/images/n4sjamk.png)
+
 ## Kuka?
+
+
 
 [N4S@JAMK](http://n4sjamk.github.io) projekti ryhmä on osa [N4S](http://n4s.fi)-tutkimusohjelmaa. Tänä kesänä olemme vahvistaneet projektiryhmään aiemmpien vuosien tapaan opiskelija voimilla. 
 

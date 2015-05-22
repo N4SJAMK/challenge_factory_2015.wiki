@@ -43,6 +43,7 @@ Tule oppimaan ja "nyysimään" ideoita ja osaajia!
 
 [Tutustu ennakkoon tuotoksiimme github muodossa!](https://github.com/N4SJAMK)
 
+![](https://openclipart.org/image/300px/svg_to_png/27072/egore911-gold-lorry.png)
 
 
 

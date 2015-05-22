@@ -16,7 +16,9 @@ Löydät jo aiemmempia tekemisiämme [täältä](http://n4sjamk.github.io/challe
 
 ## Mitä ?
 
-Tiimin päätehtävä on ollut tutkia ja kehittää prosessimalli ja toimintatapa, joka soveltuu nopeaan jatkuvan julkisun malliin (Continuous Delivery). Käytämme työskentelyn pohjana ryhmän kehittämää ja kasaamaa ["Corolla"](http://www.n4s.fi/2015magazine/article9/)-työkaluketjua. Tämän työympäristön avulla on kehitetty open source palvelu nimeltä [Contriboard](http://n4sjamk.github.io/contriboard/). 
+Tiimin päätehtävä on ollut tutkia ja kehittää prosessimalli ja toimintatapa, joka soveltuu nopeaan jatkuvan julkaisun malliin (Continuous Delivery). Käytämme työskentelyn pohjana ryhmän kasaamaa ["Corolla"](http://www.n4s.fi/2015magazine/article9/)-työkaluketjua. Tämän työympäristön avulla tuotetaan palvelua nimeltä [Contriboard](http://n4sjamk.github.io/contriboard/). 
+
+Contriboard on Open Source ratkaisu, jonka taustalta löytyy useita erittäin edistyneitä teknlogioita! Kannattaa käyttää hetki aikaa ja tutustua... 
 
 ![](https://www.dropbox.com/s/x55zsamn47buh26/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31.png?dl=1)
 
@@ -26,15 +28,17 @@ Tiimin päätehtävä on ollut tutkia ja kehittää prosessimalli ja toimintatap
 
 Tavoitteena tällä kaikella on tuottaa tietämystä miten hommat kannattaa tehdä nykypäivän työvälineillä ja miten asioita voidaan tehdä nopeasti. Voitte myös tutustua käytettyihin tekniikoihin ja toimintatapoihin.
 
-Teknologioita:
+Teknologioita ja osa-alueita:
 
 * [Corolla](https://github.com/N4SJAMK/teamboard-meta/wiki/about-production-environment)
 * Scrumban
 * React, Node
-* Docker
-* Amazon
-* HAProxy
-* Mockups
+* Jenkins
+* Vagrant
+* Docker, Composer
+* Amazon + HAProxy 
+* Mockups (Ninja Mock)
+* Mallipohjainen testaust (Q-Automate, fMBT, MBPeT)
 
 
 

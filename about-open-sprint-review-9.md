@@ -54,6 +54,6 @@ Tai lisää nimesi [doodle listaan](http://doodle.com/f25rhmipinqwc58g)!
 VOIT pyytää myös työtoweriasi osallistumaan puolestasi! Muista kuitenkin ilmoittautua! 
 
 
-Tervetuloa!
-N4S@JAMK + Challenge Factoryn puolesta
-Marko "NarsuMan" Rintamäki
+### Tervetuloa!
+
+NarsuMan & N4S@JAMK & Challenge Factory 

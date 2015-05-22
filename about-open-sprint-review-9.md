@@ -18,9 +18,9 @@ Tiimin päätehtävä on ollut tutkia ja kehittää prosessimalli ja toimintatap
 
 ## Milloin ja missä?
 
-Paikka: ICT Dynamo, Piippukatu 2
-Aika: Tiistaina 2.6.2015 alkaen 10:00 ->
-Tila: D404
+  * Paikka: ICT Dynamo, Piippukatu 2
+  * Aika: Tiistaina 2.6.2015 alkaen 10:00 ->
+  * Tila: D404
 
 
 ## Miksi ?

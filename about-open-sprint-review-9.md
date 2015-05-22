@@ -21,6 +21,18 @@ Tilassa: Dxxx
 
 Tavoitteena tällä kaikella on tuottaa tietämystä miten hommat kannattaa tehdä nykypäivän työvälineillä ja miten asioita voidaan tehdä nopeasti. Voitte myös tutustua käytettyihin tekniikoihin ja toimintatapoihin.
 
+Teknologioita:
+
+* [Corolla](
+* Scrumban
+* React, Node
+* Docker
+* Amazon
+* HAProxy
+* Mockups
+* 
+
+
 ## Mitä minä hyödyn tästä? 
 
 NYT ON TUHANNEN EURON PAIKKA! 

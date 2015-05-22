@@ -3,6 +3,12 @@ Tervetuloa N4S@JAMK-projektin avoimeen ([Sprint 9](http://searchsoftwarequality.
   * Paikka: ICT Dynamo, Piippukatu 2
   * Aika: Tiistaina 2.6.2015 alkaen 10:00 ->
   * Tila: D404
+  
+No perskeles! Miten pääsen mukaan!?
+
+  * Lähetä viesti suoraan minulle marko.rintamaki@jamk.fi
+  * Lisää itsesi ja towerisi nimi [doodle listaan](http://doodle.com/f25rhmipinqwc58g)! 
+
 
 ![](http://n4sjamk.github.io/contriboard/images/n4sjamk.png)
 
@@ -65,14 +71,7 @@ Paananen, Joni](https://www.theseus.fi/handle/10024/89236)
 Teamboard 2.0 -palvelussa, Jarmo Viinikanoja](https://www.theseus.fi/handle/10024/80577)
 
 
-## Osallistuminen ?
 
-Lähetä viesti suoraan minulle marko.rintamaki@jamk.fi
-Tai lisää nimesi [doodle listaan](http://doodle.com/f25rhmipinqwc58g)! 
-
-
-
-VOIT pyytää myös työtoweriasi osallistumaan puolestasi! Muista kuitenkin ilmoittautua! 
 
 
 ### Tervetuloa!

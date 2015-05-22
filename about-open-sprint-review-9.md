@@ -16,10 +16,12 @@ Tiimin päätehtävä on ollut tutkia ja kehittää prosessimalli ja toimintatap
 
 ![](https://www.dropbox.com/s/x55zsamn47buh26/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31.png?dl=1)
 
-## Milloin ?
+## Milloin ja missä?
 
-Tiistaina 2.6.2015
-Tilassa: D404
+Paikka: ICT Dynamo, Piippukatu 2
+Aika: Tiistaina 2.6.2015 alkaen 10:00 ->
+Tila: D404
+
 
 ## Miksi ?
 

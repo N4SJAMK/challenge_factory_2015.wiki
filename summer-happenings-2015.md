@@ -25,8 +25,11 @@ N4S@JAMK & Challenge Factory tiimipäivä
 
 ## Teema: Mitä kettua!?
 
-Olen varannut alustavasti Lilliputti Golf Radan alkaen 12:30 -> 1.5 h
-Olen myös pyytänyt esityksen ruokavaihtoehdoista JokoThai-pikaruokalasta
+Ohjelma: 
+
+-Haetaan Sivasta juomaa (jos saan luvat kaljaan)
+-Olen varannut alustavasti Lilliputti Golf Radan alkaen 12:30 -> 1.5 h
+-Olen myös pyytänyt esityksen ruokavaihtoehdoista JokoThai-pikaruokalasta
 
 ![](https://www.dropbox.com/s/ayfish2qe7y82iq/juomat.JPG?dl=1)
 ![](https://www.dropbox.com/s/l9ncn45eaev6d0i/kahvi.JPG?dl=1)

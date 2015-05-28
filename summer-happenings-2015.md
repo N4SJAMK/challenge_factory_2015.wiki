@@ -28,7 +28,7 @@ N4S@JAMK & Challenge Factory tiimipäivä
  * Eli pidetään tiimipäivä 
   * Tavoitteena tutustua tiimin jäseniin epämuodollisemmassa tilassa..
   * Ehdotus Pe 5.6.2015 Klo 12:00 ->
-  * Syömään, pelit + iltapäivä ilman suunnitelmaa  
+  * Syömään, juomaan + kahvi+ jäätelö + MiniGolf-peli + iltapäivä voidaan organisoitua vapaasti tilanteen mukaan :) Tapahtuma loppuu kun siltä tuntuu. 
   * N4S@JAMK-tiimi + Challenge Factory + Inssityöntekijät
 
 

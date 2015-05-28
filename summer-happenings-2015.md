@@ -41,7 +41,7 @@ Ohjelma:
 Klo 12:00 -> 
 
   * Haetaan Sivasta juomaa (jos saan luvat kaljaan)
-  * Olen varannut alustavasti Lilliputti Golf Radan alkaen 12:30 -> 1.5 h
+  * Olen varannut alustavasti [Lilliputti Golf Radan](https://www.facebook.com/pages/Lilliputti-Minigolf/213513382023385?sk=photos_stream) alkaen 12:30 -> 1.5 h
   * Olen myös pyytänyt esityksen ruokavaihtoehdoista [JokoThai-pikaruokalasta](http://www.jokothai.fi/)
 
 

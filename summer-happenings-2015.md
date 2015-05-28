@@ -28,9 +28,15 @@ N4S@JAMK & Challenge Factory tiimipäivä
 Olen varannut alustavasti Lilliputti Golf Radan alkaen 12:30 -> 1.5 h
 Olen myös pyytänyt esityksen ruokavaihtoehdoista JokoThai-pikaruokalasta
 
->Hei Puhuimme päivällä satamassa ruokailusta.
-Liitteenä tuotekuvamme joita voimme tarjota. 
+![](https://www.dropbox.com/s/ayfish2qe7y82iq/juomat.JPG?dl=1)
+![](https://www.dropbox.com/s/l9ncn45eaev6d0i/kahvi.JPG?dl=1)
+![](https://www.dropbox.com/s/kpdvtsogtgz5p3n/kanakookoskeitto.JPG?dl=1)
+![](https://www.dropbox.com/s/x02egdyz298ir70/kevatkaarule.JPG?dl=1)
+![](https://www.dropbox.com/s/73wcsyfutwhfr5y/miehinen.JPG?dl=1)
+![](https://www.dropbox.com/s/k3qq0ex1u1z6t0k/thaiburger.JPG?dl=1)
+![](https://www.dropbox.com/s/yabxiptc5yxfdvz/thaiwich.JPG?dl=1)
 
+>Hei Puhuimme päivällä satamassa ruokailusta. Liitteenä tuotekuvamme joita voimme tarjota. 
 Toki jos on jotain erikoistoiveita niin voimme toteuttaa "mitä vaan" jos on etukäteistilaus.<
 
 
@@ -57,4 +63,3 @@ Challenge Factoryn sulkeminen
   * N4S@JAMK-tiimi + Challenge Factory + Inssityöntekijät
 
  
-

@@ -25,6 +25,8 @@ N4S@JAMK & Challenge Factory tiimipäivä
 
 ![](https://nensarjakuvat.files.wordpress.com/2010/04/elainlajit-12-kettu-721.jpg)
 
+[Linkki alkuperäiseen lähteeseen](https://nensarjakuvat.wordpress.com/)
+
 ## Teema: Mitä kettua!?
 
  * Eli pidetään tiimipäivä 

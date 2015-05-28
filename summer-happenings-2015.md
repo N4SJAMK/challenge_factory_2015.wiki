@@ -26,16 +26,12 @@ N4S@JAMK & Challenge Factory tiimipäivä
 ## Teema: Mitä kettua!?
 
 Olen varannut alustavasti Lilliputti Golf Radan alkaen 12:30 -> 1.5 h
-Olen myös pyytänyt tarjouksen JokoThai-pikaruokalasta
+Olen myös pyytänyt esityksen ruokavaihtoehdoista JokoThai-pikaruokalasta
 
-Ehdotetut vaihtoehdot ovat tässä:
-
-Hei
-
-Puhuimme päivällä satamassa ruokailusta.
+>Hei Puhuimme päivällä satamassa ruokailusta.
 Liitteenä tuotekuvamme joita voimme tarjota. 
 
-> Toki jos on jotain erikoistoiveita niin voimme toteuttaa "mitä vaan" jos on etukäteistilaus. <
+Toki jos on jotain erikoistoiveita niin voimme toteuttaa "mitä vaan" jos on etukäteistilaus.<
 
 
 

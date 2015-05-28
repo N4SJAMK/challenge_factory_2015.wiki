@@ -23,6 +23,8 @@ Pidämme yrityksille avoimen sprint katselmoinnin 2.6.2015
 
 N4S@JAMK & Challenge Factory tiimipäivä
 
+![](https://nensarjakuvat.files.wordpress.com/2010/04/elainlajit-12-kettu-721.jpg)
+
 ## Teema: Mitä kettua!?
 
  * Eli pidetään tiimipäivä 

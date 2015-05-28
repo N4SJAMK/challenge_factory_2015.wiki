@@ -25,9 +25,16 @@ N4S@JAMK & Challenge Factory tiimipäivä
 
 ## Teema: Mitä kettua!?
 
+ * Eli pidetään tiimipäivä 
+  * Tavoitteena tutustua tiimin jäseniin epämuodollisemmassa tilassa..
+  * Ehdotus Pe 5.6.2015 Klo 12:00 ->
+  * Syömään, pelit + iltapäivä ilman suunnitelmaa  
+  * N4S@JAMK-tiimi + Challenge Factory + Inssityöntekijät
+
+
 Ohjelma: 
 
-Klo 12:00 ->
+Klo 12:00 -> 
 
   * Haetaan Sivasta juomaa (jos saan luvat kaljaan)
   * Olen varannut alustavasti Lilliputti Golf Radan alkaen 12:30 -> 1.5 h
@@ -48,12 +55,7 @@ Toki jos on jotain erikoistoiveita niin voimme toteuttaa "mitä vaan" jos on etu
 
 
 
-  * Eli pidetään tiimipäivä 
-  * Tavoitteena tutustua tiimin jäseniin
-  * Ehdotus Pe 5.6.2015 Klo 12:00 ->
-  * Syömään, Biljardi, keikka? (muita vaihtoehtoja) 
-  * N4S@JAMK-tiimi + Challenge Factory + Inssityöntekijät
-
+ 
 
 
 # CF Kaunailta 2015  

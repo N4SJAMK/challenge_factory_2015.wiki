@@ -5,7 +5,15 @@ Tervetuloa N4S@JAMK-projektin avoimeen ([Sprint 9](http://searchsoftwarequality.
   * Paikka: ICT Dynamo, Piippukatu 2
   * Aika: Tiistaina 2.6.2015 alkaen 10:00 ->
   * Tila: D404
+  * Ongelmia? ota yhteyttä marko.rintamakiREMOVE@jamk.fi 0504071047 
   
+
+  
+KAHVIA KAHVIA!
+  * Jos tulet hieman ennakossa niin nappaa kuppi kahvia alakerran aulasta. Avainsana on "Need For Speed"
+
+
+
 No perskeles! Miten pääsen mukaan!?
 
 ![](https://openclipart.org/image/300px/svg_to_png/188374/bringinghome-the-turkey.png)
@@ -80,3 +88,4 @@ Teamboard 2.0 -palvelussa, Jarmo Viinikanoja](https://www.theseus.fi/handle/1002
 ### Tervetuloa!
 
 NarsuMan & N4S@JAMK & Challenge Factory 
+

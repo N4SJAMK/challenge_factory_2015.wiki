@@ -2,23 +2,6 @@
 
 Kerään tähän tietoa, mahdollisesti tulevista tapahtumistap projektin puitteissa..
 
-# Open Sprint 9 Review 
-
-Pidämme yrityksille avoimen sprint katselmoinnin 2.6.2015 
-
-  * Alkaa 10:00    
-  * Tilassa DXXX
-
-[Review 9 Agenda](about-open-sprint-review-9)
-
-
-
-
-
-
-
-
-
 # CF Kettuketer 2015 
 
 N4S@JAMK & Challenge Factory tiimipäivä

@@ -15,6 +15,11 @@ N4S@JAMK & Challenge Factory tiimipäivä
   * Eli pidetään tiimiilta ruokailun merkeissä 
   * Tavoitteena tutustua tiimin jäseniin epämuodollisemmassa tilassa..
   * Pe 5.6.2015 Klo 16:00 -> [SOHVILLE](http://www.sohwi.fi/)
+
+
+![](http://www.sohwi.fi/foodalbum10_logoweb.png)
+
+
   * Budjetti per nasse ~20€ (ei sisällä alkoholijuomia)
   * Tapahtuma loppuu kun siltä tuntuu (Ajattelin käydä [Vakiopaineessa](https://www.facebook.com/vakiopainebaari)). 
   * N4S@JAMK-tiimi + Challenge Factory + Inssityöntekijät

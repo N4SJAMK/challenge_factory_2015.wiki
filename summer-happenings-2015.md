@@ -12,7 +12,9 @@ N4S@JAMK & Challenge Factory tiimipäivä
 
 ## Teema: Mitä kettua!?
 
-  * Pidämme tiimiillan ruokailun merkeissä 
+
+
+  * Pidämme tiimiillan ruokailun merkeissä 
   * Tavoitteena tutustua tiimin jäseniin epämuodollisemmassa tilassa
   * Pe 5.6.2015 Klo 16:00 -> [SOHVILLE](http://www.sohwi.fi/)
 

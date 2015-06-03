@@ -23,6 +23,8 @@ N4S@JAMK & Challenge Factory tiimipäivä
 
 
   * Budjetti per nasse ~20€ (ei sisällä alkoholijuomia)
+
+  * HUOM! Kiinnostaako Snooker-peli ruokailun jälkeen? Voisin varata muutaman pöydän...
   * Tapahtuma loppuu kun siltä tuntuu (Ajattelin käydä [Vakiopaineessa](https://www.facebook.com/vakiopainebaari)). 
   * N4S@JAMK-tiimi + Challenge Factory + Inssityöntekijät
 

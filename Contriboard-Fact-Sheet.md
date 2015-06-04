@@ -1,14 +1,14 @@
 ##Mikä on Contriboard ?
 
-Contriboard -palvelu on virtuaalinen seinätaulu, jonka avulla eri yksilöt, ryhmät ja isommatkin työpajat voivat tehostaa yhdessä ideointia. Contriboard -palvelun avulla eri henkilöt voivat koostaa syntyviä ideoita ja ajatuksia yhdessä säköisen taulun muodossa. Contriboardin avulla luodon sähköisen taulun kuvana voidaa käyttää ennalta määriteltyjä  työskentelypohjia. Palvelun käyttäjät voivat hyödyntää myös tarvittaessa omia taustakuvia.  Työskentelyn tueksi luodun taulun eri tapahtuvat näkyvät kaikille heti ja tämän myötä on mahdollista toimia kätevästi myös etänä.
+Contriboard -palvelu on virtuaalinen seinätaulu, jonka avulla ihmiset ja isommatkin ryhmät voivat tehostaa  ideointia. Contriboard -palvelun avulla eri henkilöt voivat koota syntyviä ideoita ja ajatuksia sähköiseen "fläppitauluun". Palvelussa luodun taulun pohjakuvana voidaa käyttää valmiita tai itse luotuja työskentelypohjia. Taulun tapahtumat näkyvät kaikille heti ja tämä mahdollistaa työskentelyn paikkariippumattomasti.
 
-## Miten sitä voi käyttää ?
+## Miten palvelua käytetään ?
 
-Contriboard -tuotteeseen kirjaudutaan omalla sähköpostitunnuksella, jonka jälkeen voit luoda itsellesi oman taulun (Board). Sopivan työskentelypohjan voit valita jo olemassa olevista tai tehdä tarvittaessa täysin oman. Voit kutsua ystäväsi, työtoverisi tai muut asiasta kiinnostuneet luomallesi taululle lähettämälle heille yksinkertaisesti kutsun yksilöllisen URL -linkin muodossa. 
+Contriboard -tuotteeseen kirjaudutaan käyttäen sähköpostitunnusta, jonka jälkeen käyttäjä voi luoda itselleen oman taulun (Board). Sopiva työskentelypohja voidaan valita jo olemassa olevista pohjista tai  käyttää omaa pohjaa. Käyttäjä voi kutsua ystäviä, työtovereita tai muita asiasta kiinnostuneita luomalleen taululle lähettämälle heille yksilöllisen URL -linkin. 
 
-## Miksi Contriboard
+## Miksi valita Contriboard ?
  
-Kantava-ajatus tuotteella on helpottaa ideoiden keräämistä ja jatko jalostamista mahdollisimman yksinkertaisella toimintatavalla. Käyttäjä voi valita työvälineensä vapaasti. Tarvitaan vain verkkoselain ja internet yhteys. Tuotetut ideat voida siirtää taululta yksikertaiseen teksti ja kuvamuotoon. 
+Tuote mahdollistaa yksinkertaisen toimintatavan ideoiden keräämiseen ja jatkokäsittelyyn. Tuotetut ideat voidaan tallettaa taululta yksikertaiseen teksti- tai kuvamuotoon. Tämän jälkeen koostettu tieto on helposti käytettävissä ja jaettavissa vaikka sähköpostitse ideointiin osallistuneille. Käyttöön tarvitaan vain verkkoselain ja internet-yhteys. 
 
 
 ## Mistä löydän lisää tietoa Contriboard -tuotteesta?

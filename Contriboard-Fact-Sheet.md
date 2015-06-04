@@ -8,9 +8,13 @@ Kantava-ajatus tuotteella on helpottaa ideoiden keräämistä ja jatko jalostami
 
 ## Ideoista käytäntöön
 
-Tuotetut ideat voida siirtää taululta kätevästi tekstin ja kuvan muotoon. Yksikertainen tiedosto muoto helpottaa jatkokäsittelyä 
+Tuotetut ideat voida siirtää taululta kätevästi tekstin ja kuvan muotoon. Yksikertainen tiedosto muoto helpottaa jatkokäsittelyä. 
 
 
-Mistä löydän lisää tietoa Contriboard -tuotteesta?
+## Mistä löydän lisää tietoa Contriboard -tuotteesta?
 
 http://contriboard.n4sjamk.org/
+
+[Facebook Contriboard](https://www.facebook.com/pages/Contriboard/912688245420584?fref=ts)
+
+

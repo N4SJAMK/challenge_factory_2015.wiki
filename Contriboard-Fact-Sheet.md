@@ -1,10 +1,14 @@
-Mikä on Contriboard ?
+##Mikä on Contriboard ?
 
 Contriboard -palvelu on sähköinen ideointiseinä, jonka avulla työpajaryhmät voivat tehostaa ideointia. Contriboard -palvelun avulla eri henkilöt voivat kerätä syntyviä ideoita säköiselle taululle. Taulun näkymä päivittyy jatkuvasti, joten työskentely etänä onnistuu myös kätevästi.
 
+## Miten sitä voi käyttää ?
+
 Kantava-ajatus tuotteella on helpottaa ideoiden keräämistä ja jatko jalostamista mahdollisimman yksinkertaisella toimintatavalla. Käyttäjä voi valita työvälineensä vapaasti. Tarvitaan vain verkkoselain ja internet yhteys. 
 
-Tuotetut ideat voida siirtää taululta yksinkertaiseen tekstimuotoon. Tämä mahdollistaa helpon jatkokäsittelyn ja tuotokset voidaan jakaa nopeasti esimerkiksi sähköpostin muodossa.
+## Ideoista käytäntöön
+
+Tuotetut ideat voida siirtää taululta kätevästi tekstin ja kuvan muotoon. Yksikertainen tiedosto muoto helpottaa jatkokäsittelyä 
 
 
 Mistä löydän lisää tietoa Contriboard -tuotteesta?

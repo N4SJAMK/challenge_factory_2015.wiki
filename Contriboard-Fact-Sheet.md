@@ -1,7 +1,8 @@
 ##Mikä on Contriboard ?
 
-Contriboard -palvelu on virtuaalinen seinätaulu, jonka avulla eri yksilöt, ryhmä ja isommatkin työpajat voivat tehostaa ideointia. Contriboard -palvelun avulla eri henkilöt keräävät syntyvät ideat säköisen taulun muotoon. Työn ohjauksessa voidaan käyttää ennalta määriteltyjä taustakuvia ja työpohjia. Työpohjia voi valmistella ennakkoon varsin vapaasti. 
-Taulun tapahtumat ja muutokset näkyvät kaikille käyttäjille ja sen myötä on mahdollista toimia kätevästi myös etätyön muodossa.
+Contriboard -palvelu on virtuaalinen seinätaulu, jonka avulla eri yksilöt, ryhmät ja isommatkin työpajat voivat tehostaa yhdessä ideointia. Contriboard -palvelun avulla henkilöt voivat koostaa syntyviä ideoita ja ajatuksia säköisen taulun muodossa. Työskentelyn ohjauksessa voidaan soveltaa ennalta määriteltyjä taustakuvia ja työpohjia. 
+Palvelun käyttäjät voivat soveltaa varsin helposti myös jo hyväksi toteamiaan työpohjia.
+Taululla tapahtuvat muutokset näkyvät kaikille heti ja tämän myötä on mahdollista toimia kätevästi myös etänä.
 
 ## Miten sitä voi käyttää ?
 

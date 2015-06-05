@@ -13,7 +13,7 @@ Contriboard -palveluun kirjaudutaan käyttäen sähköpostitunnusta, jonka jälk
 
 ## Miksi kannattaa valita Contriboard -palvelu?
  
-Kilpailevista ratkaisuista Contriboard - palvelu eroaa suoraviivaisella ja yksinkertaisella käyttölogiikallaan. Palvelun käyttäminen on tehty hyvin helpoksi, joka edesauttaa sen käyttöä isommissakin ryhmissä. Palvelun avulla kerätyt ideat voidaan nopeasti siirtää yksinkertaiseen teksti- tai kuvamuotoon, jonka jälkeen koostettu tieto on helposti käytettävissä ja jaettavissa esim. sähköpostitse ideointiin osallistuneille. 
+Palvelun käyttäminen on tehty hyvin helpoksi suoraviivaisen ja yksinkertaisen käyttölogiikan avulla, joka edesauttaa sen käyttöä isommissakin ryhmissä. Palvelun avulla kerätyt ideat voidaan nopeasti siirtää yksinkertaiseen teksti- tai kuvamuotoon, jonka jälkeen koostettu tieto on helposti käytettävissä ja jaettavissa esim. sähköpostitse ideointiin osallistuneille. 
 
 ## Mistä löydän lisää tietoa palvelusta?
 

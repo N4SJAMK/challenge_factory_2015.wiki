@@ -1,4 +1,4 @@
-##Uusi väline ideoinnin tueksi!
+##Uutta ideoinnin tueksi!
 
 ![](https://www.dropbox.com/s/kk70vdkddb4frgt/contriboard.png?dl=1)
 
@@ -13,7 +13,7 @@ Contriboard -palveluun kirjaudutaan käyttäen sähköpostitunnusta, jonka jälk
 
 ## Miksi kannattaa valita Contriboard -palvelu?
  
-Kilpailevista ratkaisuista Contriboard - palvelu eroaa suoraviivaisella ja yksinkertaisella käyttölogiikallaan. Palvelun käyttäminen on tehty hyvin helpoksi, joka edesauttaa sen käyttöä isommissakin ryhmissä. Palvelun avulla kerätyt ideat voidaan nopeasti siirtää yksinkertaiseen teksti- tai kuvamuotoon. Tämän jälkeen koostettu tieto on helposti käytettävissä ja jaettavissa vaikka sähköpostitse ideointiin osallistuneille. 
+Kilpailevista ratkaisuista Contriboard - palvelu eroaa suoraviivaisella ja yksinkertaisella käyttölogiikallaan. Palvelun käyttäminen on tehty hyvin helpoksi, joka edesauttaa sen käyttöä isommissakin ryhmissä. Palvelun avulla kerätyt ideat voidaan nopeasti siirtää yksinkertaiseen teksti- tai kuvamuotoon, jonka jälkeen koostettu tieto on helposti käytettävissä ja jaettavissa esim. sähköpostitse ideointiin osallistuneille. 
 
 ## Mistä löydän lisää tietoa palvelusta?
 

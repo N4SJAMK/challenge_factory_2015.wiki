@@ -11,7 +11,7 @@ Contriboard -palveluun kirjaudutaan käyttäen sähköpostitunnusta, jonka jälk
  
 Kilpailevista ratkaisuista Contriboard - palvelu eroaa suoraviivaisella ja yksinkertaisella käyttölogiikallaan. Palvelun omaksuminen on tehty hyvin helpoksi, joka edesauttaa sen käyttöä isommissakin ryhmissä. Palvelun avulla kerätyt ideat voidaan nopeasti siirtää yksikertaiseen teksti- tai kuvamuotoon. Tämän jälkeen koostettu tieto on helposti käytettävissä ja jaettavissa vaikka sähköpostitse ideointiin osallistuneille. 
 
-## Mistä löydän lisää tietoa Contriboard -tuotteesta?
+## Mistä löydän lisää tietoa Contriboard -palvelusta?
 
 http://contriboard.n4sjamk.org/
 

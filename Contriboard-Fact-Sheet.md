@@ -1,3 +1,7 @@
+## Contriboard
+
+![](https://www.dropbox.com/s/kk70vdkddb4frgt/contriboard.png?dl=1)
+
 ##Mikä on Contriboard -palvelu?
 
 Contriboard -palvelu on virtuaalinen seinätaulu, jonka avulla yksittäiset ihmiset ja isommatkin ryhmät voivat tehostaa  ideointia. Sen avulla eri henkilöt voivat koota syntyviä ideoita ja ajatuksia sähköiseen "fläppitauluun". Palvelussa luodun taulun pohjakuvana voidaa käyttää joko valmiita tai itse luotuja työskentelypohjia. Taulun tapahtumat näkyvät kaikille heti ja tämä mahdollistaa työskentelyn paikasta riippumatta.
@@ -13,7 +17,9 @@ Kilpailevista ratkaisuista Contriboard - palvelu eroaa suoraviivaisella ja yksin
 
 ## Mistä löydän lisää tietoa palvelusta?
 
+
 http://contriboard.n4sjamk.org/
 
 [Facebook Contriboard](https://www.facebook.com/pages/Contriboard/912688245420584?fref=ts)
+
 

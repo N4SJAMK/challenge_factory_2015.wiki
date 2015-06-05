@@ -4,13 +4,12 @@ Contriboard -palvelu on virtuaalinen seinätaulu, jonka avulla ihmiset ja isomma
 
 ## Miten palvelua käytetään?
 
-Contriboard -palveluun kirjaudutaan käyttäen sähköpostitunnusta, jonka jälkeen käyttäjä voi luoda työtilassa (Workspace) itselleen oman taulun (Board). Luodulle taululle voidaan valita työskentelypohja jo olemassa olevista pohjista tai käyttää omaa pohjaa. Käyttäjä voi kutsua ystäviä, työtovereita tai muita asiasta kiinnostuneita luomalleen taululle lähettämälle heille taulukohtaisen URL -linkin. 
+Contriboard -palveluun kirjaudutaan käyttäen sähköpostitunnusta, jonka jälkeen käyttäjä voi luoda työtilassa (Workspace) itselleen oman taulun (Board). Luodulle taululle voidaan valita työskentelypohja jo olemassa olevista pohjista tai käyttää omaa pohjaa. Käyttäjä voi kutsua ystäviä, työtovereita tai muita asiasta kiinnostuneita luomalleen taululle lähettämälle heille taulukohtaisen URL -linkin. Käyttöön tarvitaan vain verkkoselain ja internet-yhteys. 
+
 
 ## Miksi kannattaa valita Contriboard -palvelu?
  
-Kilpailevista ratkaisuista Contriboard - palvelu eroaa suoraviivaisella ja yksinkertaisella käyttölogiikallaan. Palvelun omaksuminen on tehty hyvin helpoksi, joka edesauttaa sen käyttöä isommissakin ryhmissä.
-Palvelun avulla kerätyt ideat voidaan nopeasti siirtää yksikertaiseen teksti- tai kuvamuotoon. Tämän jälkeen koostettu tieto on helposti käytettävissä ja jaettavissa vaikka sähköpostitse ideointiin osallistuneille. Käyttöön tarvitaan vain verkkoselain ja internet-yhteys. 
-
+Kilpailevista ratkaisuista Contriboard - palvelu eroaa suoraviivaisella ja yksinkertaisella käyttölogiikallaan. Palvelun omaksuminen on tehty hyvin helpoksi, joka edesauttaa sen käyttöä isommissakin ryhmissä. Palvelun avulla kerätyt ideat voidaan nopeasti siirtää yksikertaiseen teksti- tai kuvamuotoon. Tämän jälkeen koostettu tieto on helposti käytettävissä ja jaettavissa vaikka sähköpostitse ideointiin osallistuneille. 
 
 ## Mistä löydän lisää tietoa Contriboard -tuotteesta?
 

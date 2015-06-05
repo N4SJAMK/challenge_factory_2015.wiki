@@ -1,4 +1,4 @@
-## Contriboard
+##Uusi väline ideoinnin tueksi!
 
 ![](https://www.dropbox.com/s/kk70vdkddb4frgt/contriboard.png?dl=1)
 

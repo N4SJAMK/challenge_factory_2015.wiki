@@ -1,18 +1,18 @@
-##New to support brainstorming!
+##A new tool to support brainstorming!
 
 ![](https://www.dropbox.com/s/kk70vdkddb4frgt/contriboard.png?dl=1)
 
 ##What is the Contriboard -service?
 
-Contriboard - service is a virtual whiteboard, which can be used for efficient brainstorming by individual people and bigger groups. With it, people can collect new ideas and thoughts into a digital "flipchart". The board created into the service can have different backgrounds as a base to work on, either provided or self-made. The actions on the board are visible for all participants immediately, and it's possible to work from any location.
+Contriboard - service can be considered as a virtual whiteboard, which can be used for efficient brainstorming either by individual people or even bigger groups. People can use it to collect new ideas and thoughts into a digital "flip chart". Boards created with the service can have different backgrounds as a base to work on, either provided or self-made. It's possible to use it for working in any location or even on the road, and all actions on the board can immediately be seen by all participants.
 
 ##How to use the service?
 
-The user can sign in to the Contriboard -service with his email, after which he is able to create new boards into the workspace. He can choose a background as a base to work on by selecting one from the provided backgrounds or by creating one of his own. The user can invite friends, coworkers or anyone who might be interested into his board by sending them a board specific URL-link. It takes only an Internet browser and a connection to start using Contriboard.
+The user can use  his own email to sign in to the Contriboard -service, after which he is able to create new boards in the workspace. He can choose a background as a base to work on by selecting one from the provided backgrounds or by creating one of his own. The user can invite friends, coworkers or anyone who might be interested into his board by sending them a board specific URL-link. It takes only an Internet browser and a connection to start using Contriboard.
 
-##Why should you choose Contriboard?
+##Why should you use Contriboard?
 
-It's very easy to use the service with its simple and linear using logic, which eases its usage even with larger groups. The ideas collected with the service can be quickly converted into a simple text or image format.  After this the collected data can be easily used or shared with the people who attended the brainstorming by email for example.
+The service has a very simple and linear using logic, which makes it easy to use even with larger groups. The ideas collected with the service can be quickly converted to simple text or image format, after which the collected data can be easily used or shared for example by email with the people who attended the brainstorming.
 
 ##Where can I find more information about the service?
 

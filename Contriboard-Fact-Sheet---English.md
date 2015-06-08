@@ -12,7 +12,7 @@ The user can sign in to the Contriboard -service with his email, after which he 
 
 ##Why should you choose Contriboard?
 
-It has been made very easy to use the service with its simple and linear logic, which eases its usage even with larger groups. The ideas collected with the service can be quickly converted into a simple text or image format.  After this the collected data can be easily used or shared with the people who attended the brainstorming by email for example.
+It's very easy to use the service with its simple and linear using logic, which eases its usage even with larger groups. The ideas collected with the service can be quickly converted into a simple text or image format.  After this the collected data can be easily used or shared with the people who attended the brainstorming by email for example.
 
 ##Where can I find more information about the service?
 

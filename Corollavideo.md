@@ -1,3 +1,4 @@
+[Video](https://www.youtube.com/watch?v=8JDICUBkjM8&feature=youtu.be)
 ## Intro
 Introduction to DevOps tool chain
 (Corolla)
@@ -31,3 +32,4 @@ Jenkins is working on the background with amazon web services and Docker to publ
 
 ## Corollapilvi
 As you saw, Corolla covers all three DevOps fields; software engineering, quality assurance, and service operations and monitoring. The whole tool chain, processes and methods are working under one team’s control. Let’s see what our fellow customer thinks after the update.
+

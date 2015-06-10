@@ -8,8 +8,8 @@
  * [Digile N4S](http://n4s.fi)
  * [JAMK?](http://www.jamk.fi/fi/Etusivu/)
  * [Tekes](http://tekes.fi)
- * [Projektiryhmäesittely](http://n4sjamk.github.io)
- * [Challenge Factory 2015](http://n4sjamk.github.io/challenge-factory)
+ * Projektiryhmän esittely http://n4sjamk.github.io
+ * Challenge Factory 2015 http://n4sjamk.github.io/challenge-factory
 
 ## Projektiryhmä N4S@JAMK & Challenge Factory 2015
 

@@ -5,12 +5,10 @@
 
 ## N4S-Tutkimusohjelma
 
-
-  * [Mikä on N4S ?](http://n4s.fi) 
-  * [JAMK?](http://www.jamk.fi/fi/Etusivu/)
+ * [Mikä on N4S ?](http://n4s.fi) 
+ * [JAMK?](http://www.jamk.fi/fi/Etusivu/)
 
 ## Projektiryhmä N4S@JAMK & Challenge Factory 2015
-
 
  * [Projektiryhmän esittely](http://n4sjamk.github.io/)
  * [Projektiryhmän esittely](http://n4sjamk.github.io/challenge_factory)

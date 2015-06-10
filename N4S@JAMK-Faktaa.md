@@ -14,9 +14,6 @@
  * [Projektiryhmä N4S](http://n4sjamk.github.io)
  * [Challenge Factory 2015](http://n4sjamk.github.io/challenge-factory)
 
- * []()
- * [Challenge Factory 2015](http://n4sjamk.github.io/challenge-factory)
-
 ## Contriboard referenssituote
 
   * [Mikä on Contriboard?](https://github.com/N4SJAMK/challenge_factory_2015/wiki/Contriboard-Fact-Sheet)

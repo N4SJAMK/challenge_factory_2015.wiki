@@ -12,6 +12,7 @@
 ## Projektiryhmä N4S@JAMK & Challenge Factory 2015
 
  * [Projektiryhmä N4S](http://n4sjamk.github.io)
+ * [Projektiryhmä N4S](http://n4sjamk.github.io)
 
  * []()
  * [Challenge Factory 2015](http://n4sjamk.github.io/challenge-factory)

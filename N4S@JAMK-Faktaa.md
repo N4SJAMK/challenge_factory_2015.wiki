@@ -2,14 +2,24 @@
   * [Mikä on N4S ?](http://n4s.fi) 
   * [JAMK?](http://www.jamk.fi/fi/Etusivu/)
 
+## Projektiryhmämme N4S@JAMK
 
+  * [Projektiryhmän esittely](http://n4sjamk.github.io/) 
+  * ["Corolla v1.2"-työkaluketju](https://github.com/N4SJAMK/teamboard-meta/wiki/about-production-environment)
 
--Projektiryhmän esittely: http://n4sjamk.github.io/ 
--Käytämämme DevOps-työympäristö: "Corolla v1.2" https://github.com/N4SJAMK/teamboard-meta/wiki/about-production-environment 
--Mikä on Contriboard? https://github.com/N4SJAMK/challenge_factory_2015/wiki/Contriboard-Fact-Sheet 
--Contriboard Facebookissa: https://www.facebook.com/pages/Contriboard/912688245420584?fref=photo 
--Contriboard tuote GitHubissa:https://github.com/N4SJAMK/teamboard-meta/wiki 
+## Contriboard Tuote
+
+  * [Mikä on Contriboard?](https://github.com/N4SJAMK/challenge_factory_2015/wiki/Contriboard-Fact-Sheet)
+  * [Contriboard Facebook](https://www.facebook.com/pages/Contriboard/912688245420584?fref=photo) 
+  * [Contriboard GitHub](https://github.com/N4SJAMK/teamboard-meta/wiki)
+
+## Teknologoita 
 -Contriboard:in testauksesta: 
+
+## Kehitysvälineet
+
+
+## Q/A
 
 Välineinä: Robot Framework, fMBT, Q-Automate, Testlink, Locust etc.. 
 
@@ -17,6 +27,10 @@ Ympäristöt:
 https://github.com/N4SJAMK/contriboard_test_automation_envs 
 Skriptit: 
 https://github.com/N4SJAMK/teamboard-test 
+
+
+
+## Palvelutuotanto ja seuranta
 
 Kysy lisää.... 
 

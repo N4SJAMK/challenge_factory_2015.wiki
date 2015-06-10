@@ -28,7 +28,7 @@
   * Amazon, Digital Ocean
   * ...
 
-## Kehitysvälineitä
+## Menetelmät ja välieet
 
 * ["Corolla v1.2"-työkaluketju](https://github.com/N4SJAMK/teamboard-meta/wiki/about-production-environment)
 

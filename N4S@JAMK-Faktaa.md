@@ -30,9 +30,15 @@
   * Amazon, Digital Ocean
   * ...
 
-## Q/A
+## QA / Testaus
 
-### Välineet Robot Framework, fMBT, Q-Automate, Testlink, Locust etc.. 
+### Työvälineet 
+
+  * Robot Framework
+  * fMBT
+  * Q-Automate
+  * Testlink
+  * Locust 
 
 [Testi ympäristöt](https://github.com/N4SJAMK/contriboard_test_automation_envs) 
 [Testi skriptit](https://github.com/N4SJAMK/teamboard-test) 

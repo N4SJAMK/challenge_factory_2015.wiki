@@ -9,29 +9,33 @@
   * [Mikä on N4S ?](http://n4s.fi) 
   * [JAMK?](http://www.jamk.fi/fi/Etusivu/)
 
-## Projektiryhmämme N4S@JAMK
-
+## Projektiryhmä N4S@JAMK & Challenge Factory 2015
 
 
   * [Projektiryhmän esittely](http://n4sjamk.github.io/)
-  * ["Corolla v1.2"-työkaluketju](https://github.com/N4SJAMK/teamboard-meta/wiki/about-production-environment)
+  
 
 
-## Contriboard Tuote
+## Contriboard referenssituote
 
   * [Mikä on Contriboard?](https://github.com/N4SJAMK/challenge_factory_2015/wiki/Contriboard-Fact-Sheet)
   * [Contriboard Facebook](https://www.facebook.com/pages/Contriboard/912688245420584?fref=photo) 
   * [Contriboard GitHub](https://github.com/N4SJAMK/teamboard-meta/wiki)
 
 ## Teknologoita 
--Contriboard:in testauksesta: 
 
-## Kehitysvälineet
+  * Node.JS, React, Docker, InfluxDB, 
+  * Amazon, Digital Ocean
+  * ...
+
+## Kehitysvälineitä
+
+* ["Corolla v1.2"-työkaluketju](https://github.com/N4SJAMK/teamboard-meta/wiki/about-production-environment)
 
 
 ## Q/A
 
-Välineinä: Robot Framework, fMBT, Q-Automate, Testlink, Locust etc.. 
+Välineitä: Robot Framework, fMBT, Q-Automate, Testlink, Locust etc.. 
 
 Ympäristöt: 
 https://github.com/N4SJAMK/contriboard_test_automation_envs 

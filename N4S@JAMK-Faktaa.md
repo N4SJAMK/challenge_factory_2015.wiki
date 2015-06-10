@@ -9,8 +9,9 @@
 
 ## Projektiryhmämme N4S@JAMK
 
-  * [Projektiryhmän esittely](http://n4sjamk.github.io/) 
+  * [Projektiryhmän esittely](http://n4sjamk.github.io/)
   * ["Corolla v1.2"-työkaluketju](https://github.com/N4SJAMK/teamboard-meta/wiki/about-production-environment)
+
 
 ## Contriboard Tuote
 

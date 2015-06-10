@@ -20,7 +20,9 @@
   * [Contriboard Facebook](https://www.facebook.com/pages/Contriboard/912688245420584?fref=photo) 
   * [Contriboard GitHub](https://github.com/N4SJAMK/teamboard-meta/wiki)
 
-## 
+## Menetelmät ja välineet
+
+  * ["Corolla v1.2"-työkaluketju](https://github.com/N4SJAMK/teamboard-meta/wiki/about-production-environment)
 
 ## Teknologoita 
 
@@ -28,25 +30,18 @@
   * Amazon, Digital Ocean
   * ...
 
-## Menetelmät ja välieet
-
-* ["Corolla v1.2"-työkaluketju](https://github.com/N4SJAMK/teamboard-meta/wiki/about-production-environment)
-
-
 ## Q/A
 
-Välineitä: Robot Framework, fMBT, Q-Automate, Testlink, Locust etc.. 
+### Välineet Robot Framework, fMBT, Q-Automate, Testlink, Locust etc.. 
 
-Ympäristöt: 
-https://github.com/N4SJAMK/contriboard_test_automation_envs 
-Skriptit: 
-https://github.com/N4SJAMK/teamboard-test 
-
-
+[Testi ympäristöt](https://github.com/N4SJAMK/contriboard_test_automation_envs) 
+[Testi skriptit](https://github.com/N4SJAMK/teamboard-test) 
 
 ## Palvelutuotanto ja seuranta
 
-Kysy lisää.... 
+  * Jarmo 
+  * Influxdb
+  * Grapphite 2
 
 
 

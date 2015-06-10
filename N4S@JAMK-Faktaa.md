@@ -13,6 +13,7 @@
 
 
   * [Projektiryhmän esittely](http://n4sjamk.github.io/)
+  * [Projektiryhmän esittely](http://n4sjamk.github.io/challenge_factory)
   
 
 

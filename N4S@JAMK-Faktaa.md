@@ -14,12 +14,13 @@
  * [Projektiryhmän esittely](http://n4sjamk.github.io/)
  * [Challenge Factory 2015](http://n4sjamk.github.io/challenge-factory/)
 
-
 ## Contriboard referenssituote
 
   * [Mikä on Contriboard?](https://github.com/N4SJAMK/challenge_factory_2015/wiki/Contriboard-Fact-Sheet)
   * [Contriboard Facebook](https://www.facebook.com/pages/Contriboard/912688245420584?fref=photo) 
   * [Contriboard GitHub](https://github.com/N4SJAMK/teamboard-meta/wiki)
+
+## 
 
 ## Teknologoita 
 

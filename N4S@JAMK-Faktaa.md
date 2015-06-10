@@ -11,9 +11,9 @@
 
 ## Projektiryhmä N4S@JAMK & Challenge Factory 2015
 
- * [test](http://n4sjamk.github.io)
+ * [Projektiryhmä N4S](http://n4sjamk.github.io)
 
- * [Projektiryhmä N4S]()
+ * []()
  * [Challenge Factory 2015](http://n4sjamk.github.io/challenge-factory)
 
 ## Contriboard referenssituote

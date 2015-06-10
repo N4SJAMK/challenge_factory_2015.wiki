@@ -4,10 +4,14 @@
 ![](https://www.dropbox.com/s/vne8e45r00oe3j6/n4s_jamk_logo.png?dl=1)
 
 ## N4S-Tutkimusohjelma
+
+
   * [Mikä on N4S ?](http://n4s.fi) 
   * [JAMK?](http://www.jamk.fi/fi/Etusivu/)
 
 ## Projektiryhmämme N4S@JAMK
+
+
 
   * [Projektiryhmän esittely](http://n4sjamk.github.io/)
   * ["Corolla v1.2"-työkaluketju](https://github.com/N4SJAMK/teamboard-meta/wiki/about-production-environment)

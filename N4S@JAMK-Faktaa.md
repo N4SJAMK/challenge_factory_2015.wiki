@@ -10,6 +10,11 @@
  * [Tekes](http://tekes.fi)
 
 ## Projektiryhmä N4S@JAMK & Challenge Factory 2015
+
+ * [Projektiryhmän esittely](http://n4sjamk.github.io/)
+ * [Projektiryhmän esittely]((http://n4sjamk.github.io/challenge-factory/)
+
+
 ## Contriboard referenssituote
 
   * [Mikä on Contriboard?](https://github.com/N4SJAMK/challenge_factory_2015/wiki/Contriboard-Fact-Sheet)

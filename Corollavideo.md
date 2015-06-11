@@ -1,8 +1,3 @@
-[Video](https://www.youtube.com/watch?v=8JDICUBkjM8&feature=youtu.be)
-## Intro
-Introduction to DevOps tool chain
-(Corolla)
-
 ## customer  
 Arrgghh! Why this board is so small!?!??! 
 
@@ -10,16 +5,16 @@ Arrgghh! Why this board is so small!?!??!
 Let’s have a look what happens to the customer’s feedback. The angriest man in Finland is using Contriboard. The service is produced with our so-called Corolla production chain. This tool chain and processes fit perfectly to the current modern DevOps development.
 
 ## Planning cloud :
-Here are the services we are using at planning phase. User Voice sends users’ feedback to developers via Flowdock chat channel and Github. 
+Here are the services we are using at the planning phase. User Voice sends users’ feedback to the developers via Flowdock chat channel and Github. 
 
 ## Heli flowdock :
 customer: aaaaaaaaaaaaaaaarghhhhhh!!!!
 
 ## Discussion :
-Team takes customer’s frustration and feedback on the table and try to find the solution. 
+The Team takes the customer’s frustration and feedback to the table and try to find the solution. 
 
 ## Planning cloud:
-Friendly customer’s pain is now fully understood and team’s ideas are converted into tasks in Trello. Ninjamock is used for speeding up the design process by visualizing the features and changes. 
+The Friendly customer’s pain is now fully understood and the team’s ideas are converted into tasks in Trello. Ninjamock is used for speeding up the design process by visualizing the features and changes. 
 
 ## Development cloud :
 Now that designing and tasking is done, we can move onto implementation. We update a new source code to Github which is integrated with automation deployment service called Jenkins.

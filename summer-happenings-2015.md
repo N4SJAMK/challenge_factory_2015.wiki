@@ -2,6 +2,21 @@
 
 Kerään tähän tietoa, mahdollisesti tulevista tapahtumistap projektin puitteissa..
 
+
+
+# CF Kaunailta 2015  
+
+Challenge Factoryn sulkeminen
+
+## Teema: Älä mulle ala kettuileen!
+
+  * Eli pidetään challenge factoryn sulkemistilaisuus
+  * Tavoitteena arvioida tehtyä ja tulevaa syksyä 
+  * Ehdotus To 30.7.2015 Klo 12:00 ->
+  * Syödään ja saunotaan?
+  * N4S@JAMK-tiimi + Challenge Factory + Inssityöntekijät
+
+ 
 # CF Kettuketer 2015 
 
 N4S@JAMK & Challenge Factory tiimipäivä
@@ -28,24 +43,3 @@ N4S@JAMK & Challenge Factory tiimipäivä
   * Tapahtuma loppuu kun siltä tuntuu (Ajattelin käydä [Vakiopaineessa](https://www.facebook.com/vakiopainebaari)). 
   * N4S@JAMK-tiimi + Challenge Factory + Inssityöntekijät
 
-
-
-
-
-
- 
-
-
-# CF Kaunailta 2015  
-
-Challenge Factoryn sulkeminen
-
-## Teema: Älä mulle ala kettuileen!
-
-  * Eli pidetään challenge factoryn sulkemistilaisuus
-  * Tavoitteena arvioida tehtyä ja tulevaa syksyä 
-  * Ehdotus To 30.7.2015 Klo 12:00 ->
-  * Syödään ja saunotaan?
-  * N4S@JAMK-tiimi + Challenge Factory + Inssityöntekijät
-
- 

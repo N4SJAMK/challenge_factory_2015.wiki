@@ -4,20 +4,23 @@ Kerään tähän tietoa, mahdollisesti tulevista tapahtumistap projektin puittei
 
 
 
-# CF Kaunailta 2015  
+## CF Kaunailta 2015  
 
 Challenge Factoryn sulkeminen
 
-## Teema: Älä mulle ala kettuileen!
+### Teema: Älä mulle ala kettuileen!
 
   * Eli pidetään challenge factoryn sulkemistilaisuus
   * Tavoitteena arvioida tehtyä ja tulevaa syksyä 
-  * Ehdotus To 30.7.2015 Klo 12:00 ->
+  * To 30.7.2015 Klo 12:00 ->
   * Syödään ja saunotaan?
   * N4S@JAMK-tiimi + Challenge Factory + Inssityöntekijät
+  * Varattuna Innova 4-sauna alkaen 16:00 -24:00
+
+# Olleet ja menneet
 
  
-# CF Kettuketer 2015 
+## CF Kettuketer 2015 
 
 N4S@JAMK & Challenge Factory tiimipäivä
 

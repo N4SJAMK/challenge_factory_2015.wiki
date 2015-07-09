@@ -34,5 +34,7 @@
   * Kaikki esilletulleet huomiot kirjataan tänne contriboard.n4sjamk.org/boards/559cfbbed2f46e2200db810e/access/bc640b1e
 
 
+## Testikohteet
 
+Heli, (1 kpl macbook air, safari)
 

@@ -45,7 +45,7 @@ Tuloksia!
 se kommenttinumero ie:n css varmaan vaan kusee)
   * edgessä ei toimi touch eventit ei void draggaa
   * toi 40 merkkii on liian pieni kyl kommentteihi (*vähän)
-  * kommentoidessa ajaksi tulee 22 tuntia sitten... 
+  * kommentoidessa ajaksi tulee 22 tuntia sitten... (https://github.com/N4SJAMK/teamboard-client-react/issues/116)
   * kommenttia lisätessä jos unohtaa painaa Add comment ni ei kommentti mene, huomasin vasta kuuden kommentin jälkeen kun olin painellu vaan Save nappia
   * Onko Turku perseestä ? Kommentoi? löi kertaalleen internal server erroria
   * Lopettakaas kommentointi. Niitä vaaan tulee. (330 ois varmaan lähempänä)
@@ -73,5 +73,4 @@ se kommenttinumero ie:n css varmaan vaan kusee)
   * dropdownin nuoli IE:llä
   * lagin määrä Ie:llä on sanoinkuvaamaton
   
-
 

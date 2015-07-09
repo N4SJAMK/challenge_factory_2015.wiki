@@ -37,5 +37,5 @@ Tuloksia!
   * Käyttäjä nimet ei näy board membersissä selain firefox
   * vaihdoin värin, jotta löytäisin omat lappuni...
   * mun laput katos yhtäkkiä johonkin ? (Tommi)
-  *
-
+  * aktiiviset käyttäjät 52 - Älkää lisätkö käyttäjiä!
+  * Chromella ja Operalla ei kummallakaan näy käyttäjien nimiä

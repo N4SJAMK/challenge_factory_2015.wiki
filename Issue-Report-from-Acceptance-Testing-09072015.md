@@ -38,7 +38,7 @@ Tuloksia!
   * vaihdoin värin, jotta löytäisin omat lappuni...
   * mun laput katos yhtäkkiä johonkin ? (Tommi)
   * aktiiviset käyttäjät 52 - Älkää lisätkö käyttäjiä!
-  * Chromella ja Operalla ei kummallakaan näy käyttäjien nimiä
+  * Chromella ja Operalla ei kummallakaan näy käyttäjien nimiä (https://github.com/N4SJAMK/teamboard-client-react/issues/117)
   * kännykällä ei voi scrollaa board members-taulua (Opo Android Chrome)
   * Windows phonella noir hajoo pikkasen kyl kans On sun lappui näkyny @Tommi,
   * voisiko lappuihin saada ajan näkyviin, jolloin lappu on tehty..

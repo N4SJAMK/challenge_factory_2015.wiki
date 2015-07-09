@@ -16,6 +16,8 @@
   * Eli jakaannutaan eri luokkiin, joista löytyy eri koneita.
   * Ilmoittakaa Flowdockissa, jos oletta valmiina ja missä mahdollisesti toimitte.
   * Tulen tarvittaessa avaamaan ovia (Narsu)  
+  * Pyrkikää seuraamaan testiä myös puhelimelta / pad laitteilta
+  * Tiimissä >2 jäsentä, niin ainakin toinen voi kommentoida samaan aikaan (Flowdockissa) jos tilanne sitä vaatii
 
 ##Mitä tehdään.
 

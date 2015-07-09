@@ -27,13 +27,13 @@ Tuloksia!
 
 ### Test Scenario : 50 yhtäaikaista käyttäjää (1 user + 49 Guest) + Sama tilanne hires suomi kartta valitse kotikulmat  sijoita lappu sen ylle ja tee 10 tikettiä joissa otsikkona "Oma nimi + numero 1-10" 
 
-  * Olisi hyvä jos olis search tai omien lappujen etsintätoiminto 
-  * pitäis varmaan tarkistaa ja estää ettei samalla guest nimellä pääsisi kaks samaa
+  * Olisi hyvä jos olis search tai omien lappujen etsintätoiminto  (Feature Request trellossa)
+  * pitäis varmaan tarkistaa ja estää ettei samalla guest nimellä pääsisi kaks samaa 
   * laudalla liikkuminen on hankalaaaa...
   * gief zoom
-  * zoom on pakollinen ominaisuus kännykällä mahoton työstää tällasen kokosta lautaa
-  * scrollable ei toimi safarilla? ainakaan member listingissa
-  * ja toi urlin pasteeminen on vähän epäloogista kun et voi toisesta selaimesta suoraan sitä boardia pastee vaan piti ottaa täältä se access linkki
+  * zoom on pakollinen ominaisuus kännykällä mahoton työstää tällasen kokosta lautaa (Feature Request trellossa)
+  * scrollable ei toimi safarilla? ainakaan member listingissa (https://github.com/N4SJAMK/teamboard-client-react/issues/116)
+  * ja toi urlin pasteeminen on vähän epäloogista kun et voi toisesta selaimesta suoraan sitä boardia pastee vaan piti ottaa täältä se access linkki (Feature Request trellossa)
   * Käyttäjä nimet ei näy board membersissä selain firefox
   * vaihdoin värin, jotta löytäisin omat lappuni...
   * mun laput katos yhtäkkiä johonkin ? (Tommi)

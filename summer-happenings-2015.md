@@ -6,6 +6,8 @@ Kerään tähän tietoa, mahdollisesti tulevista tapahtumistap projektin puittei
 
 ## CF Kaunailta 2015  
 
+![](https://upload.wikimedia.org/wikipedia/fi/2/2c/Uuno_Turhapuro_juliste_1973.JPG)
+
 Challenge Factoryn sulkeminen
 
 ### Teema: Älä mulle ala kettuileen!

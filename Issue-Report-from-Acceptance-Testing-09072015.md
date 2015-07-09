@@ -21,15 +21,15 @@ Tuloksia!
   * Minimap sekoilee 3X20 5X20 kuva ei tahdo asettua 
   * Lopulta 5X20 toimii
   * Lappujen löytäminen hankalaa, koska kuvan koko vaihtuu
-  * haluaisin valita kaikki laput yhtäaikaa...
+  * haluaisin valita kaikki laput yhtäaikaa... (Trello feature request)
 
 
 ### Test Scenario : 50 yhtäaikaista käyttäjää (1 user + 49 Guest) + Sama tilanne hires suomi kartta valitse kotikulmat  sijoita lappu sen ylle ja tee 10 tikettiä joissa otsikkona "Oma nimi + numero 1-10" 
 
   * Olisi hyvä jos olis search tai omien lappujen etsintätoiminto  (Feature Request trellossa)
   * pitäis varmaan tarkistaa ja estää ettei samalla guest nimellä pääsisi kaks samaa 
-  * laudalla liikkuminen on hankalaaaa...
-  * gief zoom
+  * laudalla liikkuminen on hankalaaaa... (OK)
+  * gief zoom (OK)
   * zoom on pakollinen ominaisuus kännykällä mahoton työstää tällasen kokosta lautaa (Feature Request trellossa)
   * scrollable ei toimi safarilla? ainakaan member listingissa (https://github.com/N4SJAMK/teamboard-client-react/issues/116)
   * ja toi urlin pasteeminen on vähän epäloogista kun et voi toisesta selaimesta suoraan sitä boardia pastee vaan piti ottaa täältä se access linkki (Feature Request trellossa)

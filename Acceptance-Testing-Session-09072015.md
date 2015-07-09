@@ -1,7 +1,8 @@
 
 #Yhteiskäyttökokeilu
 
-Pidetään 9.7.2015 aamupäivän aikana vielä yhteiskäyttökokeilu! 
+  * Pidetään 9.7.2015 aamupäivän aikana vielä yhteiskäyttökokeilu! 
+  * Etsitään tilat ja asemat klo 9:30 mennessä ja aloitetaan heti kun kaikille sopii!
 
 ##Tavoite:
 

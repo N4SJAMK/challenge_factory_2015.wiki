@@ -36,5 +36,6 @@
 
 ## Testikohteet
 
-Heli, (1 kpl macbook air, safari)
-
+  * Heli, (1 kpl macbook air, safari)
+  * Matti (1kpl Chrome Ubuntu + OSX Safari)
+  * Niko (1kpl Windows Chrome Version 43.0.2357.130 m)

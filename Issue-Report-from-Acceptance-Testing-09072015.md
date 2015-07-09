@@ -54,8 +54,8 @@ se kommenttinumero ie:n css varmaan vaan kusee)
 
 ### Test Scenario : 50 yhtäaikaista käyttäjää (1 user + 49 Guest) + Sama tilanne hires viidakko kartta valitse kotipesä ja   sijoita lappu sen ylle ja tee 10 tikettiä joissa otsikkona "Oma nimi + numero 1-10" 
  
-  * näytössä on jokin pieni valkoinen loota..ei ole kuvassa kiinni kun liikkuu kyllä - mut ei pysty liikuttaa, liikkuu kartan mukana
-  * se loota on kaikkien tikettien kommenttien lukumäärä
+  * näytössä on jokin pieni valkoinen loota..ei ole kuvassa kiinni kun liikkuu kyllä - mut ei pysty liikuttaa, liikkuu kartan mukana 
+  * se loota on kaikkien tikettien kommenttien lukumäärä (https://github.com/N4SJAMK/teamboard-client-react/issues/119)
 
 
 

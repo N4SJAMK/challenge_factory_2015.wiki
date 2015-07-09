@@ -60,6 +60,8 @@ se kommenttinumero ie:n css varmaan vaan kusee)
 
 
 
-### Test Scenario : 75 yhtäaikaista käyttäjää (1 user + 49 Guest) + Sama tilanne hires viidakko kartta valitse kotipesä ja   sijoita lappu sen ylle ja tee 10 tikettiä joissa otsikkona "Oma nimi + numero 1-10" 
+### Test Scenario : 100 yhtäaikaista käyttäjää (1 user + 49 Guest) + Sama tilanne hires viidakko kartta valitse kotipesä ja   sijoita lappu sen ylle ja tee 10 tikettiä joissa otsikkona "Oma nimi + numero 1-10" 
 
   * Yritetään luoda yli 100 käyttäjää laudalle!
+
+  *

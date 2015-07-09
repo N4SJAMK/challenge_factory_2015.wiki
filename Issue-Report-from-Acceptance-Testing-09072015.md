@@ -50,6 +50,7 @@ se kommenttinumero ie:n css varmaan vaan kusee)
   * Onko Turku perseestä ? Kommentoi? löi kertaalleen internal server erroria
   * Lopettakaas kommentointi. Niitä vaaan tulee. (330 ois varmaan lähempänä)
   * tulee viiveellä kommentit
+  * Ipad:illä ei toiminut quest access (IOS 8.4, safari)
 
 
 ### Test Scenario : 50 yhtäaikaista käyttäjää (1 user + 49 Guest) + Sama tilanne hires viidakko kartta valitse kotipesä ja   sijoita lappu sen ylle ja tee 10 tikettiä joissa otsikkona "Oma nimi + numero 1-10" 

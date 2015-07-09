@@ -16,6 +16,8 @@ Challenge Factoryn sulkeminen
   * Syödään ja saunotaan?
   * N4S@JAMK-tiimi + Challenge Factory + Inssityöntekijät
   * Varattuna Innova 4-sauna alkaen 16:00 -24:00
+  * Ruoka projektista, mutta omat juomat mukaan. 
+  * Eli yleisesti etikettikoodi OPM = Omat Pullot Mukaan
 
 # Olleet ja menneet
 

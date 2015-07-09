@@ -7,19 +7,18 @@ Tuloksia!
 
 ### Test Scenario : 25 yhtäaikaista käyttäjää (1 user + 24 Guest) + Sama tilanne uusi kartta valitse mieli maa  sijoita lappu sen ylle ja tee 10 tikettiä joissa otsikkona "Oma nimi + numero 1-10" 
 
-  * Kuva ei näy !Taustakuva jälleen kerran thumbnail
-
-  * Otit kuvan sellasesta paikasta mistä ei saa hotlinkittää
-  * Pitäisikö olla ilmoitus " Your picuture is too low res..."
+  * Kuva ei näy !Taustakuva jälleen kerran thumbnail (OK)
+  * Otit kuvan sellasesta paikasta mistä ei saa hotlinkittää (OK)
+  * Pitäisikö olla ilmoitus " Your picuture is too low res..." (Feature request in Trello)
 
 ### Test Scenario : 25 yhtäaikaista käyttäjää (1 user + 24 Guest) + Sama tilanne lowres suomi kartta valitse kotikulmat  sijoita lappu sen ylle ja tee 10 tikettiä joissa otsikkona "Oma nimi + numero 1-10" 
 
 
-  * aika suttenen kuva viel
+  * aika suttenen kuva viel (OK)
 
 ### Test Scenario : 25 yhtäaikaista käyttäjää (1 user + 24 Guest) + Sama tilanne hires suomi kartta valitse kotikulmat  sijoita lappu sen ylle ja tee 10 tikettiä joissa otsikkona "Oma nimi + numero 1-10" 
 
-  * Minimap sekoilee 3X20 5X20 kuva ei tahdo asettua
+  * Minimap sekoilee 3X20 5X20 kuva ei tahdo asettua 
   * Lopulta 5X20 toimii
   * Lappujen löytäminen hankalaa, koska kuvan koko vaihtuu
   * haluaisin valita kaikki laput yhtäaikaa...

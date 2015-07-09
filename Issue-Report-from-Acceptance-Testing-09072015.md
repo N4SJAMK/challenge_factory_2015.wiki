@@ -48,7 +48,7 @@ se kommenttinumero ie:n css varmaan vaan kusee)
   * kommentoidessa ajaksi tulee 22 tuntia sitten... (https://github.com/N4SJAMK/teamboard-client-react/issues/116)
   * kommenttia lisätessä jos unohtaa painaa Add comment ni ei kommentti mene, huomasin vasta kuuden kommentin jälkeen kun olin painellu vaan Save nappia (https://github.com/N4SJAMK/teamboard-client-react/issues/130)
   * Onko Turku perseestä ? Kommentoi? löi kertaalleen internal server erroria
-  * Lopettakaas kommentointi. Niitä vaaan tulee. (330 ois varmaan lähempänä)
+  * Lopettakaas kommentointi. Niitä vaaan tulee. (330 ois varmaan lähempänä) (https://github.com/N4SJAMK/teamboard-client-react/issues/127)
   * tulee viiveellä kommentit
   * Ipad:illä ei toiminut quest login (IOS 8.4, safari)
 

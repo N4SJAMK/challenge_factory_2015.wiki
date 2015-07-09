@@ -17,7 +17,7 @@ Pidetään 9.7.2015 aamupäivän aikana vielä yhteiskäyttökokeilu!
 
   * Käydään saman tyyppinen sessio läpi, mutta vielä organisoidummin!
 
-  * Voit ehdottaa testauskohteita ja lisätä ne tälle laudalle contriboard.n4sjamk.org/boards/559e0964d2f46e2200dbb734/access/7cc25c5a
+  * Voit ehdottaa testauskohteita ja lisätä ne tälle laudalle http://contriboard.n4sjamk.org/boards/559e0964d2f46e2200dbb734/access/7cc25c5a
 
 ##Koordinointi & välineet
 

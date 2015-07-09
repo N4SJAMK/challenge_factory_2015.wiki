@@ -46,3 +46,5 @@
   * Narsu: (1 Kpl Ubuntu 14.04 Firefox 38 + Chrome + 1 kpl  Windows IE 10) 
   * NikoL (6kpl Windows IE 11, 6kpl Windows Chrome 43.0.2357.130, 6kpl Windows Mozilla Firefox 38.0.5, 6kpl Windows Opera 12.17)
   * Petri (Ubuntu 14.04 Chromium 41.0.2272.76 ja Firefox 38.0)
+  * Lasse (3kpl Windows IE 11, 3kpl Windows Chrome 43.0.2357.130, 3kpl Windows Mozilla Firefox 38.0.5, 3kpl Windows Opera 12.17)
+  * Tommi (6kpl Firefox 38.0.5 + 6kpl Chrome 43.0 + 6kpl IE 11.0 + 5kpl Opera 12.17 + 1kpl Android Chrome 43.0)

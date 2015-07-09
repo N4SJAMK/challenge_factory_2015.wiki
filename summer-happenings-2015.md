@@ -32,7 +32,8 @@ Challenge Factoryn sulkeminen
   * Ruoka projektista, mutta omat juomat mukaan. 
   * Eli yleisesti
 
-![](http://www.horsma.org/Images/figuuri%20Schleich%20kuvat/Hosltein_makaava_vasikka.jpg)
+![Vasikkasaaren sauna](http://www.horsma.org/Images/figuuri%20Schleich%20kuvat/Hosltein_makaava_vasikka.jpg)
+
 
 
 

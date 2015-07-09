@@ -38,7 +38,7 @@
 
   * Heli (1 kpl OS X Yosemite Safari Version 8.0.6 (10600.6.3))
   * Matti (1kpl Chrome Ubuntu + OSX Safari)
-  * Niko (1kpl Windows Chrome Version 43.0.2357.130 m)
+  * Niko (1kpl Windows Chrome Version 43.0.2357.130 m + Windows Opera 30.0.1835.88)
   * Tommi: (5kpl IE, 5kpl Chrome, 5kpl Firefox, 5kpl Opera)
   * Aatu (1kpl  Chrome Ubuntu + IOS 8.4 Safari)
   * Teemu: (1 kpl Ubuntu 14.04 Chrome 42.0.2311.135 (64-bit) + Firefox 38.0)

@@ -63,7 +63,7 @@ se kommenttinumero ie:n css varmaan vaan kusee)
 
   * Yritetään luoda yli 100 käyttäjää laudalle! OK
 
-  * Kokeillaan export muutamilta koneilta! export as image: 
+  * Kokeillaan export muutamilta koneilta! export as image: (https://github.com/N4SJAMK/teamboard-client-react/issues/118)
   * se varmaan nyt liittyy siihen bodyparseriin. tikettien määrä hajottaa
   * boardi on liian iso jos tulee toi Helin errori
   * Se oli 20 X 20 Kokeillaan taas export

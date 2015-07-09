@@ -49,5 +49,17 @@ se kommenttinumero ie:n css varmaan vaan kusee)
   * kommentoidessa ajaksi tulee 22 tuntia sitten... 
   * kommenttia lisätessä jos unohtaa painaa Add comment ni ei kommentti mene, huomasin vasta kuuden kommentin jälkeen kun olin painellu vaan Save nappia
   * Onko Turku perseestä ? Kommentoi? löi kertaalleen internal server erroria
+  * Lopettakaas kommentointi. Niitä vaaan tulee. (330 ois varmaan lähempänä)
+  * tulee viiveellä kommentit
 
+
+### Test Scenario : 50 yhtäaikaista käyttäjää (1 user + 49 Guest) + Sama tilanne hires viidakko kartta valitse kotipesä ja   sijoita lappu sen ylle ja tee 10 tikettiä joissa otsikkona "Oma nimi + numero 1-10" 
  
+  * näytössä on jokin pieni valkoinen loota..ei ole kuvassa kiinni kun liikkuu kyllä - mut ei pysty liikuttaa, liikkuu kartan mukana
+  * se loota on kaikkien tikettien kommenttien lukumäärä
+
+
+
+### Test Scenario : 75 yhtäaikaista käyttäjää (1 user + 49 Guest) + Sama tilanne hires viidakko kartta valitse kotipesä ja   sijoita lappu sen ylle ja tee 10 tikettiä joissa otsikkona "Oma nimi + numero 1-10" 
+
+  * Yritetään luoda yli 100 käyttäjää laudalle!

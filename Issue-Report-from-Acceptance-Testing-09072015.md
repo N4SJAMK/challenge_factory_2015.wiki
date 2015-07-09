@@ -72,3 +72,10 @@ se kommenttinumero ie:n css varmaan vaan kusee)
   * dropdownin nuoli IE:llä
   * lagin määrä Ie:llä on sanoinkuvaamaton
   
+
+
+### Test scenario: muita huomioita
+
+#### Käyttäjälistaus
+  * Scroll ei toimi kunnolla 
+- Android Chromessa scrollaaminen kokonaan rikki

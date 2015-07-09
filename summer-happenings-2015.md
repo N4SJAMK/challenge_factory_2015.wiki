@@ -15,7 +15,7 @@ Challenge Factoryn sulkeminen
   * To 30.7.2015 Klo 12:00 ->
   * Syödään ja saunotaan?
   * N4S@JAMK-tiimi + Challenge Factory + Inssityöntekijät
-  * Varattuna Innova 4-sauna alkaen 16:00 -24:00
+  * Varattuna [Innova 4-sauna](http://www.technopolis.fi/fi/technopolis/toimitilat/jyvaskyla/innova/Sivut/Vasikkasaari.aspx?returnurl=/fi/technopolis/toimitilat/jyvaskyla/innova/Sivut/default.aspx&returntype=campus&buildingid=0&itemgroup=) alkaen 16:00 -24:00
   * Ruoka projektista, mutta omat juomat mukaan. 
   * Eli yleisesti etikettikoodi OPM = Omat Pullot Mukaan
 
@@ -47,4 +47,3 @@ N4S@JAMK & Challenge Factory tiimipäivä
   * HUOM! Kiinnostaako [Snooker-pelit](https://www.facebook.com/pages/Jyv%C3%A4s-Snooker-Oy/144255325644440)  ruokailun jälkeen? Voisin varata muutaman pöydän...
   * Tapahtuma loppuu kun siltä tuntuu (Ajattelin käydä [Vakiopaineessa](https://www.facebook.com/vakiopainebaari)). 
   * N4S@JAMK-tiimi + Challenge Factory + Inssityöntekijät
-

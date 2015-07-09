@@ -74,8 +74,3 @@ se kommenttinumero ie:n css varmaan vaan kusee)
   
 
 
-### Test scenario: muita huomioita
-
-#### Käyttäjälistaus
-  * Scroll ei toimi kunnolla 
-- Android Chromessa scrollaaminen kokonaan rikki

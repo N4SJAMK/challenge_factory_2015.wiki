@@ -3,6 +3,7 @@
 
   * Pidetään 9.7.2015 aamupäivän aikana vielä yhteiskäyttökokeilu! 
   * Etsitään tilat ja asemat klo 9:30 mennessä ja aloitetaan heti kun kaikille sopii!
+  
 
 ##Tavoite:
 
@@ -12,7 +13,9 @@
 
 ##Miten:
  
-  * Eli jakaannutaan eri luokkiin, joista löytyy eri koneita.  
+  * Eli jakaannutaan eri luokkiin, joista löytyy eri koneita.
+  * Ilmoittakaa Flowdockissa, jos oletta valmiina ja missä mahdollisesti toimitte.
+  * Tulen tarvittaessa avaamaan ovia (Narsu)  
 
 ##Mitä tehdään.
 

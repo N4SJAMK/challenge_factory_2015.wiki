@@ -11,14 +11,19 @@ Challenge Factoryn sulkeminen
 
 ![](https://upload.wikimedia.org/wikipedia/fi/2/2c/Uuno_Turhapuro_juliste_1973.JPG)
 
+### Aika ja paikka
+
+  * To 30.7.2015 Klo 13:30 ->
+  * [Innova 4-sauna](http://www.technopolis.fi/fi/technopolis/toimitilat/jyvaskyla/innova/Sivut/Vasikkasaari.aspx?returnurl=/fi/technopolis/toimitilat/jyvaskyla/innova/Sivut/default.aspx&returntype=campus&buildingid=0&itemgroup=)sauna alkaen 16:00 -24:00
+
 ### Teema: Älä mulle ala kettuileen!
 
   * Eli pidetään challenge factoryn sulkemistilaisuus
-  * Tavoitteena arvioida tehtyä ja tulevaa syksyä 
-  * To 30.7.2015 Klo 12:00 ->
+  * Tavoitteena arvioida tehtyä työtä ja tulevaa syksyä 
+
   * Syödään ja saunotaan?
   * N4S@JAMK-tiimi + Challenge Factory + Inssityöntekijät
-  * Varattuna [Innova 4-sauna](http://www.technopolis.fi/fi/technopolis/toimitilat/jyvaskyla/innova/Sivut/Vasikkasaari.aspx?returnurl=/fi/technopolis/toimitilat/jyvaskyla/innova/Sivut/default.aspx&returntype=campus&buildingid=0&itemgroup=) alkaen 16:00 -24:00
+  
   * Ruoka projektista, mutta omat juomat mukaan. 
   * Eli yleisesti etikettikoodi OPM = Omat Pullot Mukaan
 

@@ -17,6 +17,7 @@ Challenge Factoryn sulkeminen
   * To 30.7.2015
   * Klo 13:30 -> Syömään ensin ? 
   * Klo 16:00 -23:00 [Innova 4-sauna](http://www.technopolis.fi/fi/technopolis/toimitilat/jyvaskyla/innova/Sivut/Vasikkasaari.aspx?returnurl=/fi/technopolis/toimitilat/jyvaskyla/innova/Sivut/default.aspx&returntype=campus&buildingid=0&itemgroup=)
+  * 23:00 - kaupunki....
 
 ### Teema: Älä mulle ala kettuileen!
 

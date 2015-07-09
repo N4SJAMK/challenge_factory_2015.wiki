@@ -7,12 +7,15 @@ Pidetään 9.7.2015 aamupäivän aikana vielä yhteiskäyttökokeilu!
 
   * Kerätään kaikki huomiot yhdessä eri ympäristöistä (Windows / ipad / Android etc..)
   * Mahdollisimman monta käyttäjää ja eri ympäristöä.
+  * Pädit mukaa ehdottomasti
 
 ##Miten:
  
   * Eli jakaannutaan eri luokkiin, joista löytyy eri koneita.  
 
 ##Mitä tehdään.
+
+  * Käydään saman tyyppinen sessio läpi. 
 
 ##Koordinointi & välineet
 
@@ -25,5 +28,3 @@ Pidetään 9.7.2015 aamupäivän aikana vielä yhteiskäyttökokeilu!
 
 
 
-
-Käydään saman tyyppinen sessio läpi. Pädit mukaa ehdottomasti

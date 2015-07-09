@@ -39,3 +39,15 @@ Tuloksia!
   * mun laput katos yhtäkkiä johonkin ? (Tommi)
   * aktiiviset käyttäjät 52 - Älkää lisätkö käyttäjiä!
   * Chromella ja Operalla ei kummallakaan näy käyttäjien nimiä
+  * kännykällä ei voi scrollaa board members-taulua (Opo Android Chrome)
+  * Windows phonella noir hajoo pikkasen kyl kans On sun lappui näkyny @Tommi,
+  * voisiko lappuihin saada ajan näkyviin, jolloin lappu on tehty..
+  * Kommentin poisto ja muokkaus ois varmaan ihan kätevä. (se on varmaan siellä jossain piilossa
+se kommenttinumero ie:n css varmaan vaan kusee)
+  * edgessä ei toimi touch eventit ei void draggaa
+  * toi 40 merkkii on liian pieni kyl kommentteihi (*vähän)
+  * kommentoidessa ajaksi tulee 22 tuntia sitten... 
+  * kommenttia lisätessä jos unohtaa painaa Add comment ni ei kommentti mene, huomasin vasta kuuden kommentin jälkeen kun olin painellu vaan Save nappia
+  * Onko Turku perseestä ? Kommentoi? löi kertaalleen internal server erroria
+
+ 

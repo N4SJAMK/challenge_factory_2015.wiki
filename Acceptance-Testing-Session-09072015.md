@@ -43,3 +43,4 @@
   * Aatu (1kpl  Chrome Ubuntu + IOS 8.4 Safari)
   * Teemu: (1 kpl Ubuntu 14.04 Chrome 42.0.2311.135 (64-bit) + Firefox 38.0)
   * Janne: (1kpl Ubuntu 14.04 Firefox 38.0)
+  * Narsu: (1 Kpl Ubuntu 14.04 Firefox 38 + Chrome + 1 kpl  Windows IE 10) 

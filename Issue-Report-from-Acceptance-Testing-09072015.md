@@ -62,6 +62,14 @@ se kommenttinumero ie:n css varmaan vaan kusee)
 
 ### Test Scenario : 100 yhtäaikaista käyttäjää (1 user + 49 Guest) + Sama tilanne hires viidakko kartta valitse kotipesä ja   sijoita lappu sen ylle ja tee 10 tikettiä joissa otsikkona "Oma nimi + numero 1-10" 
 
-  * Yritetään luoda yli 100 käyttäjää laudalle!
+  * Yritetään luoda yli 100 käyttäjää laudalle! OK
 
-  *
+  * Kokeillaan export muutamilta koneilta! export as image: 
+  * se varmaan nyt liittyy siihen bodyparseriin. tikettien määrä hajottaa
+  * boardi on liian iso jos tulee toi Helin errori
+  * Se oli 20 X 20 Kokeillaan taas export
+  * plain text anto noin 65000 riviä (Onko varma, että ei 65535 ?) Tulikohan kaikki ulos ?
+  * ihan hyvin aukes csv heinola-lappu oli hieno wall of comments
+  * dropdownin nuoli IE:llä
+  * lagin määrä Ie:llä on sanoinkuvaamaton
+  

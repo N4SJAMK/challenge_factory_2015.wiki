@@ -39,3 +39,4 @@
   * Heli, (1 kpl macbook air, safari)
   * Matti (1kpl Chrome Ubuntu + OSX Safari)
   * Niko (1kpl Windows Chrome Version 43.0.2357.130 m)
+  * Tommi: 5kpl IE, 5kpl Chrome, 5kpl Firefox, 5kpl Opera

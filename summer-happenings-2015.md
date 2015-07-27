@@ -26,10 +26,8 @@ Challenge Factoryn sulkeminen 30.7.2015
 
   * Eli pidetään challenge factoryn sulkemistilaisuus
   * Tavoitteena arvioida tehtyä työtä ja tulevaa syksyä 
-
-  * Syödään ja saunotaan?
+  * Syödään ja saunotaan
   * N4S@JAMK-tiimi + Challenge Factory + Inssityöntekijät
-  
   * Ruoka projektista, mutta omat juomat mukaan. 
   * Eli yleisesti
 

@@ -14,9 +14,8 @@ Challenge Factoryn sulkeminen 30.7.2015
 
   * etikettikoodi OPM = Omat Pullot Mukaan
   * To 30.7.2015
-  * Klo 14:00 -> Syömään keskustaan [Ravintola Fransmanni](https://www.raflaamo.fi/jyvaskyla/fransmanni-jyvaskyla#browsing)
-  * Budjetti on 35 €/pernuppi (Juomat eivät kuulu tilaukseen)
-  * Ruokailun jälkeen haetaan saunajuomat ja jatketaan saunalle... 
+  * Klo 14:00 -> Syömään keskustaan [Ravintola Fransmanni](https://www.raflaamo.fi/jyvaskyla/fransmanni-jyvaskyla#browsing), Budjetti on 35 €/nuppi (Juomat eivät kuulu tilaukseen)
+  * Klo 15:45 ~ Haetaan saunajuomat ja jatketaan saunalle... 
   * Klo 16:00 -23:00 [Innova 4-sauna](http://www.technopolis.fi/fi/technopolis/toimitilat/jyvaskyla/innova/Sivut/Vasikkasaari.aspx?returnurl=/fi/technopolis/toimitilat/jyvaskyla/innova/Sivut/default.aspx&returntype=campus&buildingid=0&itemgroup=)
   * 23:00 - kaupunki....
 

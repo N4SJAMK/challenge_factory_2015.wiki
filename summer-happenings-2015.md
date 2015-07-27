@@ -15,7 +15,7 @@ Challenge Factoryn sulkeminen 30.7.2015
 
 To 30.7.2015 
 
-  * Klo 8:15 -> Siivotaan tehdas ja järjestetään koneet paikalleen.
+  * Klo 8:15 -> Siivotaan luokka ja järjestetään koneet paikalleen. Harjoitteluraporttien aloittaminen..
   * Klo 14:00 -> Syömään keskustaan [Ravintola Fransmanni](https://www.raflaamo.fi/jyvaskyla/fransmanni-jyvaskyla#browsing), Budjetti on 35 €/nuppi (Juomat eivät kuulu tilaukseen)
   * Klo 15:45 ~ Haetaan saunajuomat ja jatketaan saunalle... 
   * Klo 16:00 -23:00 [Innova 4-sauna](http://www.technopolis.fi/fi/technopolis/toimitilat/jyvaskyla/innova/Sivut/Vasikkasaari.aspx?returnurl=/fi/technopolis/toimitilat/jyvaskyla/innova/Sivut/default.aspx&returntype=campus&buildingid=0&itemgroup=)

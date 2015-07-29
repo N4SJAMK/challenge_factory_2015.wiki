@@ -22,6 +22,8 @@ To 30.7.2015
   * 23:00 - kaupunki....
 
 **etikettikoodi OPM = Omat Pullot Mukaan**
+**Saunalle et tarvitse pyyhkeitä mukaan!**
+
 
 
 ### Teema: Älä mulle ala kettuileen!

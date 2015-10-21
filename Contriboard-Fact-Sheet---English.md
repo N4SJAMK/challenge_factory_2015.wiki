@@ -1,6 +1,6 @@
 ##A new tool to support brainstorming!
 
-![](https://www.dropbox.com/s/kk70vdkddb4frgt/contriboard.png?dl=1)
+![](http://contriboard.n4sjamk.org/dist/assets/img/logo.svg)
 
 ##What is the Contriboard service?
 
